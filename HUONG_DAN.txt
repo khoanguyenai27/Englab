@@ -1,0 +1,29 @@
+EngLab IELTS & Docs — Chặng 1
+
+BẮT ĐẦU HỌC
+Giải nén toàn bộ gói vào một thư mục rồi mở index.html bằng trình duyệt. Giữ css, js và assets cạnh index.html. Bạn có thể bắt đầu ở bài 001 hoặc mở Ôn tập & Thi thử → Làm bài đầu vào để nhận gợi ý bài cần học.
+Lộ trình gồm 8 chặng, mỗi chặng dành 30 ID. Bản này có bài 001–030. Ba mươi bài bao gồm phát âm, từ loại, khung câu và bốn thì: hiện tại đơn, hiện tại tiếp diễn, quá khứ đơn, tương lai đơn với will.
+
+HỌC VÀ LƯU TIẾN ĐỘ
+Đánh dấu hoàn thành khi bạn muốn tính bài vào tiến độ. Bộ lọc Cần ôn lại hiển thị bài có bài tập hoặc câu nghe chép chưa đạt 100% ở lần làm gần nhất.
+Ghi chú, kết quả các lần nộp, bài đã hoàn thành, tài liệu, thẻ từ và lịch ôn được lưu bằng localStorage trong trình duyệt đang dùng. Hãy Xuất tiến độ (.json) trước khi chuyển máy, đổi trình duyệt, chuyển thư mục bài học hoặc xóa dữ liệu trình duyệt. Nhập tiến độ cho phép xem số bài và thẻ trước khi khôi phục.
+Chọn dấu + cạnh từ vựng để lưu thẻ. Trong tài liệu, bấm vào từ để lưu cùng câu gốc. Với từ mới ngoài từ vựng của khóa, nhập nghĩa hoặc gợi ý của riêng bạn. Ở phòng ôn tập, lật thẻ rồi chọn mức nhớ. SM-2 tính ngày ôn theo ngày địa phương trên máy.
+
+ÂM THANH VÀ MICRO
+Bộ 44 âm IPA theo bảng phát âm Anh–Anh truyền thống. Các tệp âm đơn, từ và cặp từ là mẫu tổng hợp Anh–Anh bằng eSpeak NG. Câu mẫu và câu nghe chép của cả 30 bài có âm thanh đi kèm để sử dụng ngoại tuyến.
+Phòng tài liệu đọc văn bản tự nhập bằng Web Speech. Chọn giọng tiếng Anh trong cài đặt hệ điều hành nếu máy thiếu giọng. Một số giọng đọc và dịch vụ nhận dạng giọng nói cần kết nối mạng. Việc nhận dạng phụ thuộc khả năng hỗ trợ của trình duyệt.
+Cho phép micro khi muốn ghi âm. Bản ghi để nghe lại trong phiên đang học. Khi luyện nói, nghe mẫu một lần, ghi âm câu của mình rồi nghe hai bản để đối chiếu.
+Các cụm trong phòng đọc được tô theo dấu hiệu từ vựng và cấu trúc. Ví dụ “was written” gợi ý bị động. Nghĩa cụ thể của “that” phụ thuộc câu.
+
+KIỂM THỬ
+Chạy trong thư mục đã giải nén, với Python 3 và Node.js có trong PATH:
+  python kiem_thu.py
+Lệnh kiểm tra các script, cấu trúc toàn bộ bài, dải ID, độ dài câu đầu chặng, bộ IPA, tệp âm thanh, bộ đề, xử lý văn bản, chấm chính tả, SM-2 và tính hợp lệ của bản sao tiến độ.
+
+Để chạy thêm bộ kiểm thử giao diện DOM mô phỏng (chỉ dùng khi phát triển):
+  npm install --no-save --package-lock=false jsdom@26.1.0
+  python kiem_thu.py --tuong-tac
+Các kiểm thử DOM sử dụng thiết bị thu/phát và dịch vụ giọng nói mô phỏng. Việc học bằng index.html không cần Python, Node.js hay bước cài đặt nào.
+
+PHÁT TRIỂN NỘI DUNG
+Mỗi js/stageN.js khai báo window.STAGE_N. Chặng n sử dụng dải ID từ (n−1)×30+1 tới n×30. Tệp js/lessons.js gộp các chặng theo thứ tự tải trong index.html. Bảng IPA, phông chữ và âm thanh đều nằm trong gói. Giấy phép phông chữ nằm cạnh tệp font ở assets/fonts.

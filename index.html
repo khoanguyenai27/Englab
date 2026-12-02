@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101715" />
+    <title>EngLab IELTS &amp; Docs</title>
+    <link rel="icon" type="image/svg+xml" href="assets/brand.svg" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script defer src="js/ipa_data.js"></script>
+    <script defer src="js/stage1.js"></script>
+    <script defer src="js/stage2.js"></script>
+    <script defer src="js/stage3.js"></script>
+    <script defer src="js/stage4.js"></script>
+    <script defer src="js/stage5.js"></script>
+    <script defer src="js/stage6.js"></script>
+    <script defer src="js/stage7.js"></script>
+    <script defer src="js/stage8.js"></script>
+    <script defer src="js/lessons.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a href="#main" class="skip">Đến nội dung học</a>
+    <header class="topbar">
+      <div class="brand">
+        <img src="assets/brand.svg" alt="" width="36" height="36" /><strong
+          >EngLab</strong
+        ><span>IELTS &amp; Docs</span>
+      </div>
+      <div class="toolbar">
+        <span id="save-status" aria-live="polite">Lưu trên thiết bị</span
+        ><button class="toolbtn" data-act="export">
+          <i data-icon="download"></i><span>Xuất tiến độ (.json)</span></button
+        ><button class="toolbtn" data-act="import">
+          <i data-icon="upload"></i><span>Nhập tiến độ</span></button
+        ><input
+          type="file"
+          accept=".json,application/json"
+          id="import-file"
+          hidden
+        />
+      </div>
+    </header>
+    <nav class="rooms" aria-label="Phòng học">
+      <button data-room="course">
+        <i data-icon="book"></i>Khóa học 240 bài</button
+      ><button data-room="docs"><i data-icon="file"></i>Phòng tài liệu</button
+      ><button data-room="ipa"><i data-icon="wave"></i>Phòng IPA</button
+      ><button data-room="review">
+        <i data-icon="cards"></i>Ôn tập &amp; Thi thử
+      </button>
+    </nav>
+    <div id="course-layout">
+      <aside id="left" class="pane side" aria-label="Lộ trình học"></aside>
+      <div
+        class="handle"
+        data-resize="left"
+        tabindex="0"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Chỉnh chiều rộng lộ trình"
+      ></div>
+      <main id="main" class="pane lesson" tabindex="-1"></main>
+      <div
+        class="handle"
+        data-resize="right"
+        tabindex="0"
+        role="separator"
+        aria-orientation="vertical"
+        aria-label="Chỉnh chiều rộng sổ tay"
+      ></div>
+      <aside id="right" class="pane side" aria-label="Sổ tay bài học"></aside>
+    </div>
+    <main id="room-content" class="room-content" hidden tabindex="-1"></main>
+    <dialog id="modal">
+      <div id="modal-content"></div>
+      <button id="modal-close" class="iconbtn" aria-label="Đóng hộp thoại">
+        <i data-icon="x"></i>
+      </button>
+    </dialog>
+    <div role="status" aria-live="polite" id="toast"></div>
+    <noscript>Hãy bật JavaScript trong trình duyệt để mở bài học.</noscript>
+  </body>
+</html>

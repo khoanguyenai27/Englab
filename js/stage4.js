@@ -1,0 +1,1 @@
+window.STAGE_4 = [];
