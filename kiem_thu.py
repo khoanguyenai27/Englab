@@ -105,12 +105,15 @@ def main():
     js += "for(const f of " + json.dumps(html.scripts) + ")vm.runInThisContext(fs.readFileSync(f,'utf8'),{filename:f});"
     data = json.loads(run_node(node, "-e", js + "console.log(JSON.stringify({stages:STAGES,all:LESSONS,ipa:IPA_DATA,placement:PLACEMENT}));"))
     stages, rows = data["stages"], data["all"]
-    require(len(stages) == 8 and len(stages[0]) == 30, "Cần đủ 8 chặng và 30 bài chặng 1")
+    require(len(stages) == 8 and [len(group) for group in stages] == [30,30,30,30,0,0,0,0], "Cần đủ 120 bài trong 4 chặng đầu và 4 chặng chờ")
+    require(len(rows) == 120, "Cần đủ 120 bài")
     for i, group in enumerate(stages):
         require(isinstance(group, list) and len(group) <= 30, "Dữ liệu chặng")
         ids = [r["id"] for r in group]
         require(ids == list(range(30*i + 1, 30*i + len(group) + 1)), f"ID sai trong chặng {i+1}")
     require([r["id"] for r in rows] == list(range(1, len(rows)+1)), "Dải ID gộp bị trùng hoặc gián đoạn")
+    require(len({r["title"] for r in rows}) == 120, "Tiêu đề bị trùng")
+    require(len({r["model"] for r in rows}) == 120, "Câu mẫu bị trùng")
     for r in rows:
         try:
             lesson(r)
@@ -173,7 +176,7 @@ if __name__ == "__main__":
     try:
         main()
         if "--tuong-tac" in sys.argv[1:]:
-            print(run_node(shutil.which("node"), str(ROOT / "tests" / "tuong_tac.cjs")), end="")
+            print(run_node(shutil.which("node"), str(ROOT / "tests" / "120_bai.cjs")), end="")
     except (ValueError, OSError, KeyError, TypeError, subprocess.CalledProcessError) as error:
         print(f"FAIL · {error}", file=sys.stderr)
         if isinstance(error, subprocess.CalledProcessError) and error.stderr:

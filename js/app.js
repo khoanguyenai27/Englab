@@ -654,7 +654,7 @@ function startEngLab() {
     } else updatePractice(kind);
   }
   const dictIndex = new Map();
-  lessons.forEach((r) => {
+  lessons.filter((r) => r.id <= 30).forEach((r) => {
     dictIndex.set(r.model, `assets/speech/${pad(r.id)}-model.mp3`);
     r.listening.forEach(([en], i) =>
       dictIndex.set(en, `assets/speech/${pad(r.id)}-${i + 1}.mp3`),
@@ -697,7 +697,7 @@ function startEngLab() {
     stopSound();
     fileSound(path);
   }
-  function speak(lines, rate = 1) {
+  function speak(lines, rate = 1, repeat = () => false) {
     stopSound();
     const id = speechId,
       list = (Array.isArray(lines) ? lines : [lines]).flatMap((l) => {
@@ -716,7 +716,11 @@ function startEngLab() {
       });
     let position = 0;
     function next() {
-      if (id !== speechId || position >= list.length) return;
+      if (id !== speechId) return;
+      if (position >= list.length) {
+        if (!repeat()) return;
+        position = 0;
+      }
       const line = list[position++],
         fallback = dictIndex.get(line),
         syn = window.speechSynthesis;
@@ -1217,6 +1221,10 @@ function startEngLab() {
   }
   function playModel() {
     stopSound();
+    if (s.current > 30) {
+      speak(currentLine(), rate, () => loop);
+      return;
+    }
     fileSound(clipPath(), rate);
     if (sound) sound.loop = loop;
   }
