@@ -4,7 +4,7 @@ Tự học tiếng Anh nền tảng dành cho học viên Việt Nam ở mức I
 
 ## Tải về và sử dụng
 
-**[Tải EngLab-IELTS-Stage1.zip](https://github.com/khoanguyenai27/Englab/raw/refs/heads/main/EngLab-IELTS-Stage1.zip)**
+**[Tải EngLab-IELTS-Pro-UI.zip](https://github.com/khoanguyenai27/Englab/raw/refs/heads/main/EngLab-IELTS-Pro-UI.zip)**
 
 1. Nhấn liên kết tải ZIP ở trên và lưu về máy.
 2. Giải nén toàn bộ tệp ZIP vào một thư mục.
@@ -14,6 +14,8 @@ Tự học tiếng Anh nền tảng dành cho học viên Việt Nam ở mức I
 Nếu trình duyệt mở trang xem tệp ZIP trên GitHub, nhấn **Download raw file** để tải về.
 
 Ứng dụng chạy trực tiếp trên trình duyệt. Giữ các thư mục **css**, **js** và **assets** cạnh **index.html** sau khi giải nén. Chặng 2–8 sẽ hiển thị thông báo chờ nạp dữ liệu.
+
+Bản Pro UI có chế độ sáng/tối, dashboard phiên học hôm nay và luồng học 4 bước. Trong bài học, dùng phím mũi tên để chuyển bước. Với flashcard, dùng Space để lật và phím 1, 2, 3 để tự đánh giá.
 
 ## Cách học
 
@@ -35,4 +37,4 @@ Hướng dẫn chi tiết nằm trong [HUONG_DAN.txt](HUONG_DAN.txt).
 python kiem_thu.py
 ```
 
-Bộ kiểm thử dữ liệu đã đạt 30/30 bài và 44/44 âm IPA. Bộ kiểm thử tương tác DOM đã đạt 18/18 nhóm. Micro và dịch vụ giọng nói được mô phỏng trong bộ kiểm thử tương tác.
+Bộ kiểm thử dữ liệu đã đạt 30/30 bài và 44/44 âm IPA. Bản Pro UI đã đạt 9/9 nhóm kiểm thử tương tác DOM riêng cho giao diện mới. Micro và dịch vụ giọng nói được mô phỏng trong bộ kiểm thử tương tác.

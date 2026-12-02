@@ -339,7 +339,7 @@ function startEngLab() {
   if (!lessonMap.has(s.current)) s.current = lessons[0].id;
   const cur = () => lessonMap.get(s.current);
   const stageOf = (id) => Math.ceil(id / 30);
-  let room = "course",
+  let room = "home",
     tab = 0,
     expanded = new Set([stageOf(s.current)]),
     filter = "",
@@ -515,40 +515,6 @@ function startEngLab() {
     }).join("");
     return `<div class="waveart" aria-hidden="true"><svg viewBox="0 0 312 180" preserveAspectRatio="xMidYMid slice"><g fill="none" stroke="#79eab1" stroke-width="2.6" stroke-linecap="round">${bars}</g><g stroke="#75c990" stroke-width=".7" opacity=".38"><path d="M0 91h312M0 143h312"/><path d="M42 138v10m60-10v10m60-10v10m60-10v10m60-10v10"/></g></svg></div>`;
   }
-  function mainPane() {
-    const el = $("#main"),
-      r = cur(),
-      c = s.completed.includes(r.id),
-      stage = stageOf(r.id);
-    if (collapsed.main && innerWidth > 980) {
-      el.style.padding = "0";
-      el.innerHTML = rail("main", "Bài học", "book");
-      return;
-    }
-    el.style.padding = "";
-    el.innerHTML = `<div class="mobile-panels">${btn("drawer", "Lộ trình", "list", "small", 'data-side="left"')}${btn("drawer", "Sổ tay", "note", "small", 'data-side="right"')}</div><div class="topline"><div class="crumb">${ic("book")}Khóa học ${ic("chev")} Chặng ${stage} ${ic("chev")} <strong>Bài ${pad(r.id)}</strong></div><div class="flex">${btn("complete", c ? "Đã hoàn thành" : "Đánh dấu hoàn thành", "check", c ? "small soft" : "small ghost", `aria-pressed="${c}"`)}<span class="desktop-only">${iconBtn("collapse", "side", "Thu gọn bài học", 'data-side="main"')}</span></div></div>
-    <header class="hero">${art()}<div class="hero-text"><div class="eyebrow">${ic("layers")}Chặng ${String(stage).padStart(2, "0")} · ${stage === 1 ? "Nền tảng" : "Bài học"}</div><h1>${esc(r.title)}</h1><p>${esc(r.goal)}</p><div class="tags"><span class="tag code">BÀI ${pad(r.id)}</span><span class="tag">${ic(r.skill === "Phát âm" ? "wave" : r.skill === "Nghe" ? "headphones" : "book")}${esc(r.skill)}</span></div></div></header>
-    <div role="tablist" aria-label="Nội dung bài học" class="tabs">${lessonTabs.map((v, i) => `<button role="tab" id="tab-${i}" aria-selected="${i === tab}" aria-controls="tabbody" tabindex="${tab === i ? 0 : -1}" data-act="tab" data-n="${i}" class="${i === tab ? "active" : ""}">${ic(tabIcons[i])}${v}</button>`).join("")}</div><div id="tabbody" role="tabpanel" aria-labelledby="tab-${tab}"></div>
-    <footer class="end-nav">${btn("lesson", "Bài trước", "", "small", `data-n="${r.id - 1}" ${lessonMap.has(r.id - 1) ? "" : "disabled"}`)}${btn("lesson", "Bài tiếp theo", "", "small", `data-n="${r.id + 1}" ${lessonMap.has(r.id + 1) ? "" : "disabled"}`)}</footer>`;
-    tabBody();
-  }
-  function render() {
-    $$(".rooms button").forEach((b) => {
-      b.classList.toggle("active", b.dataset.room === room);
-      if (b.dataset.room === room) b.setAttribute("aria-current", "page");
-      else b.removeAttribute("aria-current");
-    });
-    $("#course-layout").hidden = room !== "course";
-    $("#room-content").hidden = room === "course";
-    if (room === "course") {
-      updateLayout();
-      leftPane();
-      mainPane();
-      rightPane();
-    } else if (room === "docs") renderDocs();
-    else if (room === "ipa") renderIPA();
-    else renderReview();
-  }
 
   const section = (l, title, content) =>
     `<section class="card"><div class="sectiontitle"><span class="letter ${l.toLowerCase()}">${l}</span><h2>${title}</h2></div>${content}</section>`;
@@ -682,9 +648,10 @@ function startEngLab() {
     log(`Bài ${pad(s.current)} · ${prettyKind[kind]}`, score, answer);
     save();
     leftPane();
-    if (kind.startsWith("dict"))
-      $("#feedback-" + kind).innerHTML = response(kind);
-    else updatePractice(kind);
+    if (kind.startsWith("dict")) {
+      const feedback = $("#feedback-" + kind);
+      if (feedback) feedback.innerHTML = response(kind);
+    } else updatePractice(kind);
   }
   const dictIndex = new Map();
   lessons.forEach((r) => {
@@ -1022,18 +989,6 @@ function startEngLab() {
       `<h2>${fresh ? "Đã lưu vào SRS" : "Thẻ từ vựng"}</h2><div class="example"><strong class="en">${esc(c.word)}</strong> <span class="ipa">${esc(c.ipa)}</span><p class="fine">${esc(c.coll)}</p><p class="copy">${esc(c.example)}</p></div><form data-form="word"><label for="word-meaning" class="formlabel">Nghĩa hoặc gợi ý của bạn</label><input id="word-meaning" name="meaning" maxlength="700" value="${esc(c.meaning)}" placeholder="Nhập nghĩa tiếng Việt"><div class="actions"><button class="btn primary">Lưu thẻ</button></div></form>`,
     );
   }
-  function renderIPA() {
-    const data = window.IPA_DATA,
-      v = data[selectedIPA];
-    const groups = ["Nguyên âm đơn", "Nguyên âm đôi", "Phụ âm"];
-    $("#room-content").innerHTML =
-      roomHead(
-        "Pronunciation Studio",
-        "Phòng luyện 44 âm IPA",
-        "Chọn một âm để nghe mẫu Anh–Anh. Đặt môi và lưỡi theo hướng dẫn, rồi thử đọc hai từ chỉ khác nhau một âm.",
-      ) +
-      `<div class="roomgrid"><section>${groups.map((g) => `<div class="ipa-group"><h2>${g} <span class="stat">${data.filter((x) => x.group === g).length}</span></h2><div class="ipa-grid">${data.map((p, i) => (p.group !== g ? "" : `<button class="phoneme ${i === selectedIPA ? "active" : ""}" aria-pressed="${i === selectedIPA}" data-act="ipa" data-n="${i}"><b>/${esc(p.symbol)}/</b><small>${esc(p.example)}</small></button>`)).join("")}</div></div>`).join("")}</section><section class="card sound-detail"><div class="sectioncap">${ic("wave")}${esc(v.group)}</div><p class="big-ipa">/${esc(v.symbol)}/</p>${btn("ipa-sound", "Nghe âm", "volume", "primary")}<h2 style="margin:20px 0 6px">Khẩu hình</h2><p class="copy">${esc(v.mouth)}</p><div class="example"><div class="between"><div><span class="fine">Từ mẫu</span><p>${esc(v.example)} <span class="ipa">${esc(v.exampleIPA)}</span></p></div>${iconBtn("ipa-example", "volume", "Nghe từ mẫu")}</div></div><h3>Cặp từ đối chiếu</h3><p class="fine">${esc(v.contrast)}</p><div class="actions">${v.pair.map((x, i) => `<button class="btn pairbtn" data-act="ipa-pair" data-n="${i}"><b>${ic("volume")} ${esc(x)}</b><span class="ipa">${esc(v.pairIPA[i])}</span><small>${esc(v.meanings[i])}</small></button>`).join("")}</div></section></div>`;
-  }
   function flashHtml() {
     const d = due();
     if (!d.some(([k]) => k === flashKey)) {
@@ -1149,6 +1104,947 @@ function startEngLab() {
     const t = $("#timer");
     if (t) t.textContent = timerText();
   }
+
+  let clip = 0,
+    rate = 1,
+    loop = false,
+    drill = 0,
+    recap = 0,
+    revealed = false,
+    built = [],
+    bank = [],
+    guidedResult = "",
+    wordDetail = "";
+  const stepNames = [
+    "Nghe & chia nhịp",
+    "Quy tắc cốt lõi",
+    "Luyện phản xạ",
+    "Ghi nhớ",
+  ];
+  let prefs = { theme: "dark", focus: false, steps: {}, days: [] };
+  try {
+    prefs = {
+      ...prefs,
+      ...JSON.parse(localStorage.getItem("englab.pro.ui") || "{}"),
+    };
+  } catch {}
+  function savePrefs() {
+    try {
+      localStorage.setItem("englab.pro.ui", JSON.stringify(prefs));
+    } catch {
+      notify("Chưa lưu được cài đặt giao diện.");
+    }
+  }
+  function activity() {
+    const day = E.localDay();
+    if (!prefs.days.includes(day)) {
+      prefs.days.push(day);
+      savePrefs();
+    }
+  }
+  function streak() {
+    const today = E.localDay(),
+      yesterday = E.addDays(today, -1);
+    let day = prefs.days.includes(today) ? today : yesterday,
+      n = 0;
+    while (prefs.days.includes(day)) {
+      n++;
+      day = E.addDays(day, -1);
+    }
+    return n;
+  }
+  function proButton(action, label, extra = "", cls = "") {
+    return (
+      '<button class="btn ' +
+      cls +
+      '" data-pro="' +
+      action +
+      '" ' +
+      extra +
+      ">" +
+      label +
+      "</button>"
+    );
+  }
+  function player() {
+    return (
+      '<div class="player"><div class="player-top"><span class="eyebrow">NGHE MẪU ANH–ANH</span><span class="fine">Bài ' +
+      pad(s.current) +
+      '</span></div><div class="clip-picks">' +
+      ["Câu mẫu", "Câu nghe 1", "Câu nghe 2"]
+        .map((t, i) =>
+          proButton(
+            "clip",
+            t,
+            'data-n="' + i + '" aria-pressed="' + (clip === i) + '"',
+            clip === i ? "soft" : "ghost",
+          ),
+        )
+        .join("") +
+      '</div><div class="play-controls">' +
+      proButton(
+        "play",
+        ic("play") + " Nghe câu",
+        'aria-label="Phát câu đang chọn"',
+        "primary play-large",
+      ) +
+      proButton(
+        "rate",
+        rate.toFixed(2).replace("1.00", "1.0") + "×",
+        'aria-label="Đổi tốc độ phát"',
+      ) +
+      proButton(
+        "loop",
+        ic("repeat") + " Lặp câu",
+        'aria-pressed="' + loop + '"',
+        loop ? "soft" : "",
+      ) +
+      proButton("stop", ic("stop"), 'aria-label="Dừng âm thanh"') +
+      "</div></div>"
+    );
+  }
+  function currentLine() {
+    return clip === 0 ? cur().model : cur().listening[clip - 1][0];
+  }
+  function clipPath() {
+    return (
+      "assets/speech/" +
+      pad(s.current) +
+      "-" +
+      (clip === 0 ? "model" : clip) +
+      ".mp3"
+    );
+  }
+  function playModel() {
+    stopSound();
+    fileSound(clipPath(), rate);
+    if (sound) sound.loop = loop;
+  }
+  function initDrill() {
+    const r = cur();
+    // Keep articles, adjectives and their noun together whenever the model supplies those groups.
+    bank = shuffled(r.parts.map((p, i) => ({ text: p[1], id: i })));
+    built = [];
+    guidedResult = "";
+  }
+  function wordButtons(text) {
+    return text
+      .split(/(\s+)/)
+      .map((w) =>
+        /\w/.test(w)
+          ? '<button class="chunk-word" data-pro="word" data-word="' +
+            esc(w.replace(/[.,!?]/g, "")) +
+            '">' +
+            esc(w) +
+            "</button>"
+          : w,
+      )
+      .join("");
+  }
+  function listenView() {
+    const r = cur(),
+      line = currentLine(),
+      groups =
+        clip === 0
+          ? r.parts
+          : (line.match(/(?:\S+\s*){1,3}/g) || [line]).map((text, i) => [
+              "Nhịp " + (i + 1),
+              text.trim(),
+              "Đọc liền cụm rồi dừng nhẹ.",
+            ]);
+    return (
+      player() +
+      '<section class="card thought"><p class="eyebrow">NGHE · DỪNG · ĐỌC NHẠI</p><div class="chunks">' +
+      groups
+        .map(
+          ([role, text, why]) =>
+            '<div class="chunk" data-role="' +
+            esc(role) +
+            '"><small>' +
+            esc(role) +
+            "</small><div>" +
+            wordButtons(text) +
+            '</div><p class="fine">' +
+            esc(why) +
+            "</p></div>",
+        )
+        .join("") +
+      '</div><p class="translation">' +
+      esc(clip === 0 ? r.translation : r.listening[clip - 1][1]) +
+      '</p><div id="word-detail">' +
+      wordDetail +
+      '</div></section><details class="card"><summary>Hội thoại & đọc thêm</summary>' +
+      r.dialogue
+        .map(
+          ([en, vi]) =>
+            '<p class="prompt">' +
+            esc(en) +
+            '</p><p class="translation">' +
+            esc(vi) +
+            "</p>",
+        )
+        .join("") +
+      '<div class="passage"><p>' +
+      esc(r.document[0]) +
+      '</p><p class="translation">' +
+      esc(r.document[1]) +
+      "</p></div>" +
+      "</details>"
+    );
+  }
+  function ruleView() {
+    const r = cur();
+    return (
+      '<section class="card core-rule"><p class="eyebrow">CÔNG THỨC 30 GIÂY</p><h2>' +
+      esc(r.goal) +
+      '</h2><div class="formula">' +
+      r.parts
+        .map(
+          ([role, text]) =>
+            "<div><span>" +
+            esc(role) +
+            "</span><strong>" +
+            esc(text) +
+            "</strong></div>",
+        )
+        .join("<b>＋</b>") +
+      '</div><p class="copy">' +
+      esc(r.intro[0]) +
+      '</p></section><section class="card"><h2>Nhìn ra lỗi · sửa từng chỗ</h2><div class="compare"><div class="compare-head bad">Cách người Việt hay dịch sai</div><div class="compare-head good">Cách người bản xứ diễn đạt</div>' +
+      r.traps
+        .map(
+          ([wrong, right]) =>
+            '<div class="bad">' +
+            esc(wrong) +
+            '</div><div class="good">' +
+            esc(right) +
+            "</div>",
+        )
+        .join("") +
+      '</div></section><details class="card"><summary>Giải thích từng bước</summary><p class="copy">' +
+      esc(r.intro.slice(1).join(" ")) +
+      "</p></details>"
+    );
+  }
+  function blanks() {
+    const tokens = E.words(cur().listening[0][0]),
+      n = Math.min(3, Math.max(2, Math.floor(tokens.length / 2)));
+    const indices = new Set([tokens.length - 1]);
+    for (let i = 1; indices.size < n && i < tokens.length; i++)
+      indices.add(Math.floor((i * tokens.length) / n) - 1);
+    return { tokens, indices };
+  }
+  function drillsView() {
+    let html =
+      '<div class="drill-tabs">' +
+      ["Ghép cụm", "Điền từ khóa", "Thu & so giọng"]
+        .map((x, i) =>
+          proButton(
+            "drill",
+            x,
+            'data-n="' + i + '" aria-pressed="' + (drill === i) + '"',
+            drill === i ? "soft" : "ghost",
+          ),
+        )
+        .join("") +
+      "</div>";
+    if (drill === 0) {
+      html +=
+        player() +
+        '<section class="card"><h2>Ghép câu bạn vừa nghe</h2><p class="translation">' +
+        esc(cur().translation) +
+        '</p><div class="build-target">' +
+        (built
+          .map((id, i) =>
+            proButton(
+              "unbuild",
+              esc(cur().parts[id][1]),
+              'data-n="' + i + '"',
+              "soft",
+            ),
+          )
+          .join("") || '<span class="fine">Chọn cụm để bắt đầu…</span>') +
+        '</div><div class="build-bank">' +
+        bank
+          .filter((t) => !built.includes(t.id))
+          .map((t, i) =>
+            proButton(
+              "build",
+              "<kbd>" + (i + 1) + "</kbd> " + esc(t.text),
+              'data-n="' + t.id + '"',
+            ),
+          )
+          .join("") +
+        '</div><div class="actions">' +
+        proButton(
+          "check-build",
+          "Kiểm tra",
+          built.length === bank.length ? "" : "disabled",
+          "primary",
+        ) +
+        proButton("reset-build", "Xếp lại") +
+        '</div><div id="build-feedback" role="status"></div></section>';
+    } else if (drill === 1) {
+      clip = 1;
+      html += player();
+      const { tokens, indices } = blanks();
+      html +=
+        '<section class="card"><h2>Giữ khung câu · nghe từ còn thiếu</h2><p class="fine">Chú ý âm cuối -s và -ed trước khi điền.</p><form data-pro-form="guided"><div class="guided">' +
+        tokens
+          .map((t, i) =>
+            indices.has(i)
+              ? '<label><span class="sr-only">Từ thứ ' +
+                (i + 1) +
+                '</span><input name="w' +
+                i +
+                '" autocomplete="off" required maxlength="70" aria-label="Từ thứ ' +
+                (i + 1) +
+                '"></label>'
+              : "<span>" + esc(t) + "</span>",
+          )
+          .join("") +
+        '</div><button class="btn primary">Kiểm tra từ khóa</button></form><div role="status">' +
+        guidedResult +
+        "</div></section>";
+    } else {
+      clip = 0;
+      html +=
+        player() +
+        '<section class="card shadow"><p class="eyebrow">SHADOWING STUDIO</p><h2>' +
+        esc(cur().model) +
+        '</h2><p class="translation">' +
+        esc(cur().translation) +
+        '</p><p class="fine">Nghe mẫu, thu câu của bạn rồi bật lần lượt hai bản để so nhịp và âm cuối.</p>' +
+        micArea(0) +
+        "</section>";
+    }
+    return (
+      html +
+      '<details class="card"><summary>Luyện thêm theo ngữ cảnh</summary>' +
+      ["mcq", "gap", "verb"].map(practiceCard).join("") +
+      "</details>"
+    );
+  }
+  function flashView(review = false) {
+    const entries = review
+      ? due().map(([key, c]) => ({
+          key,
+          word: c.word,
+          ipa: c.ipa,
+          meaning: c.meaning,
+          coll: c.coll,
+          example: c.example,
+        }))
+      : cur().vocab.map((v) => ({
+          key: keyFor(v[0]),
+          word: v[0],
+          ipa: v[1],
+          meaning: v[2],
+          coll: v[3],
+          example: v[4],
+        }));
+    const card = entries[recap % Math.max(1, entries.length)];
+    if (!card)
+      return (
+        '<section class="card"><h2>Đã ôn hết thẻ đến hạn</h2><p class="copy">Hẹn bạn ở phiên tiếp theo.</p>' +
+        proButton("home", "Về phiên học hôm nay") +
+        "</section>"
+      );
+    return (
+      '<section class="recap"><div class="between"><span class="eyebrow">' +
+      (review ? "ÔN TẬP ĐẾN HẠN" : "FLASHCARD RECAP") +
+      '</span><span class="fine">' +
+      ((recap % entries.length) + 1) +
+      " / " +
+      entries.length +
+      '</span></div><div class="flip-scene"><div class="flip-card ' +
+      (revealed ? "is-flipped" : "") +
+      '"><div class="flip-face front" ' +
+      (revealed ? "inert" : "") +
+      '><p class="eyebrow">TỪ VỰNG CỐT LÕI</p><h2>' +
+      esc(card.word) +
+      "</h2>" +
+      proButton(
+        "flash-speak",
+        ic("volume") + " Nghe từ",
+        'data-word="' + esc(card.word) + '"',
+      ) +
+      '<p class="copy">' +
+      esc(card.example) +
+      '</p></div><div class="flip-face back" ' +
+      (!revealed ? "inert" : "") +
+      '><p class="ipa">' +
+      esc(card.ipa) +
+      "</p><h2>" +
+      esc(card.meaning || "Thêm nghĩa riêng trong sổ thẻ") +
+      '</h2><p class="copy">' +
+      esc(card.coll) +
+      "</p></div></div></div>" +
+      proButton(
+        "flip-pro",
+        revealed ? "Xem mặt trước" : "Lật thẻ · Space",
+        'aria-pressed="' + revealed + '"',
+        "flip-toggle",
+      ) +
+      '<div class="flash-actions">' +
+      [
+        [1, "1 · Quên"],
+        [4, "2 · Nhớ sơ"],
+        [5, "3 · Thuộc lòng"],
+      ]
+        .map(([q, t]) =>
+          proButton(
+            "rate-pro",
+            t,
+            'data-n="' +
+              q +
+              '" data-key="' +
+              esc(card.key) +
+              '" ' +
+              (!revealed ? "disabled" : ""),
+            q === 5 ? "primary" : "",
+          ),
+        )
+        .join("") +
+      '</div><p class="fine">Lật thẻ rồi tự đánh giá để đặt lịch ôn tiếp theo.</p></section>'
+    );
+  }
+  function mainPane() {
+    const r = cur();
+    tab = prefs.steps[r.id] || 0;
+    $("#main").innerHTML =
+      '<div class="lesson-top"><div class="between">' +
+      proButton("catalog", ic("list") + " Lộ trình") +
+      '<span class="fine">Bài ' +
+      pad(r.id) +
+      " / 240</span>" +
+      proButton(
+        "focus",
+        ic("screen") + (prefs.focus ? " Hiện menu" : " Tập trung"),
+        'aria-pressed="' + prefs.focus + '"',
+      ) +
+      '</div><div class="step-progress" role="progressbar" aria-valuemin="0" aria-valuemax="4" aria-valuenow="' +
+      (tab + 1) +
+      '" aria-label="Bước học"><i style="width:' +
+      (tab + 1) * 25 +
+      '%"></i></div><h1>' +
+      esc(r.title) +
+      '</h1><p class="translation">' +
+      esc(r.goal) +
+      '</p><nav class="stepper" aria-label="Bước trong bài">' +
+      stepNames
+        .map((t, i) =>
+          proButton(
+            "step",
+            "<span>" + (i + 1) + "</span>" + t,
+            'data-n="' + i + '" ' + (i === tab ? 'aria-current="step"' : ""),
+            i === tab ? "active" : "",
+          ),
+        )
+        .join("") +
+      '</nav></div><div id="tabbody">' +
+      (tab === 0
+        ? listenView()
+        : tab === 1
+          ? ruleView()
+          : tab === 2
+            ? drillsView()
+            : flashView()) +
+      '</div><footer class="step-footer">' +
+      proButton("prev-step", "Quay lại", tab === 0 ? "disabled" : "") +
+      '<span class="fine">' +
+      (tab + 1) +
+      " / 4</span>" +
+      proButton(
+        "next-step",
+        tab === 3 ? "Hoàn thành bài" : "Tiếp tục",
+        "",
+        "primary",
+      ) +
+      '</footer><details class="card"><summary>Ghi chú cá nhân</summary><textarea id="notes" class="wide" rows="3" placeholder="Điều tôi muốn nhớ…">' +
+      esc(s.notes[r.id] || "") +
+      "</textarea></details>";
+  }
+  function dashboard() {
+    const next = lessons.find((r) => !s.completed.includes(r.id)) || cur(),
+      continuing = s.completed.includes(s.current) ? next : cur();
+    $("#room-content").innerHTML =
+      '<header class="dashboard-header"><p class="eyebrow">ENGLAB · IELTS & DOCS</p><h1>Phiên học hôm nay</h1><p class="copy">Một câu rõ hơn. Một bước tiến gần hơn.</p></header><div class="dashboard-grid"><section class="card next-lesson"><span class="eyebrow">TIẾP TỤC HỌC · BÀI ' +
+      pad(continuing.id) +
+      "</span><h2>" +
+      esc(continuing.title) +
+      '</h2><p class="copy">' +
+      esc(continuing.goal) +
+      "</p>" +
+      proButton(
+        "resume",
+        "Vào học " + ic("play"),
+        'data-n="' + continuing.id + '"',
+        "primary",
+      ) +
+      '<div class="progress-track"><i style="width:' +
+      s.completed.length / 2.4 +
+      '%"></i></div><p class="fine">' +
+      s.completed.length +
+      ' / 240 bài hoàn thành</p></section><section class="card stat-card"><span class="eyebrow">SỔ THẺ CỦA BẠN</span><strong>' +
+      due().length +
+      "</strong><h2>Thẻ cần ôn hôm nay</h2>" +
+      proButton("review-pro", "Ôn ngay", "", "soft") +
+      '</section><section class="card stat-card"><span class="eyebrow">DUY TRÌ NHỊP HỌC</span><strong>' +
+      streak() +
+      '<small> ngày</small></strong><h2>Chuỗi ngày liên tiếp</h2><div class="week">' +
+      Array.from({ length: 7 }, (_, i) => {
+        const d = E.addDays(E.localDay(), i - 6);
+        return (
+          '<span class="' +
+          (prefs.days.includes(d) ? "done" : "") +
+          '" title="' +
+          d +
+          '">' +
+          new Date(d + "T12:00:00").toLocaleDateString("vi-VN", {
+            weekday: "short",
+          }) +
+          "</span>"
+        );
+      }).join("") +
+      '</div></section><section class="card ipa-quick"><span class="eyebrow">PHÁT ÂM MỖI NGÀY</span><h2>44 âm · nền tảng rõ ràng</h2><div class="quick-sounds">' +
+      [0, 1, 3, 28, 42]
+        .map((i) =>
+          proButton(
+            "quick-ipa",
+            "/" + esc(IPA_DATA[i].symbol) + "/",
+            'data-n="' + i + '"',
+          ),
+        )
+        .join("") +
+      "</div>" +
+      proButton("ipa-room", "Mở bảng IPA") +
+      '</section></div><section class="card"><div class="between"><h2>Lộ trình 8 chặng</h2>' +
+      proButton("catalog", "Xem bài học") +
+      '</div><p class="copy">Bắt đầu chậm và chắc với 30 bài Chặng 1.</p></section>';
+  }
+  let ipaGroup = "Nguyên âm đơn";
+  function renderIPA() {
+    const v = IPA_DATA[selectedIPA],
+      voiceless = new Set(["p", "t", "k", "f", "θ", "s", "ʃ", "h", "tʃ"]);
+    $("#room-content").innerHTML =
+      roomHead(
+        "Pronunciation Studio",
+        "44 âm · nghe rõ, nói chắc",
+        "Chọn âm, đặt môi và lưỡi theo gợi ý, rồi nghe cặp từ đối chiếu.",
+      ) +
+      '<div class="ipa-tabs">' +
+      ["Nguyên âm đơn", "Nguyên âm đôi", "Phụ âm"]
+        .map((g) =>
+          proButton(
+            "ipa-group",
+            g,
+            'data-group="' + g + '" aria-pressed="' + (ipaGroup === g) + '"',
+            ipaGroup === g ? "soft" : "",
+          ),
+        )
+        .join("") +
+      '</div><p class="fine"><span class="voice-key unvoiced">Vô thanh</span> <span class="voice-key voiced">Hữu thanh</span> · Đặt tay lên cổ để cảm nhận độ rung.</p><div class="ipa-grid">' +
+      IPA_DATA.map((p, i) =>
+        p.group !== ipaGroup
+          ? ""
+          : '<button class="phoneme ' +
+            (i === selectedIPA ? "active " : "") +
+            (voiceless.has(p.symbol) ? "unvoiced" : "voiced") +
+            '" data-pro="ipa-select" data-n="' +
+            i +
+            '" aria-pressed="' +
+            (i === selectedIPA) +
+            '"><b>/' +
+            esc(p.symbol) +
+            "/</b><small>" +
+            esc(p.example) +
+            "</small></button>",
+      ).join("") +
+      '</div><section class="card sound-detail"><div class="between"><h2 class="big-ipa">/' +
+      esc(v.symbol) +
+      "/</h2>" +
+      proButton("ipa-audio", ic("volume") + " Nghe âm") +
+      '</div><p class="copy">' +
+      esc(v.mouth.split(". ")[0]) +
+      '.</p><details><summary>Hướng dẫn đầy đủ</summary><p class="copy">' +
+      esc(v.mouth) +
+      '</p></details><div class="actions">' +
+      v.pair
+        .map((w, i) =>
+          proButton(
+            "ipa-pair-pro",
+            ic("volume") +
+              " " +
+              esc(w) +
+              ' <span class="ipa">' +
+              esc(v.pairIPA[i]) +
+              "</span> · " +
+              esc(v.meanings[i]),
+            'data-n="' + i + '"',
+          ),
+        )
+        .join("") +
+      "</div></section>";
+  }
+  function catalog() {
+    modal(
+      '<h2>Khóa học 240 bài</h2><div class="catalog">' +
+        STAGES.map(
+          (group, i) =>
+            "<details " +
+            (i === 0 ? "open" : "") +
+            "><summary>Chặng " +
+            (i + 1) +
+            " · " +
+            pad(i * 30 + 1) +
+            "–" +
+            pad((i + 1) * 30) +
+            "</summary>" +
+            (group.length
+              ? group
+                  .map((r) =>
+                    proButton(
+                      "resume",
+                      '<span class="mono">' +
+                        pad(r.id) +
+                        "</span> " +
+                        esc(r.title) +
+                        (s.completed.includes(r.id) ? " ✓" : ""),
+                      'data-n="' + r.id + '"',
+                    ),
+                  )
+                  .join("")
+              : '<p class="fine">Chặng này đang chờ nạp dữ liệu</p>') +
+            "</details>",
+        ).join("") +
+        "</div>",
+    );
+  }
+  function render() {
+    document.documentElement.dataset.theme = prefs.theme;
+    document.body.classList.toggle(
+      "focus-mode",
+      prefs.focus && room === "course",
+    );
+    $$(".rooms button").forEach((b) => {
+      b.classList.toggle("active", b.dataset.room === room);
+      if (b.dataset.room === room) b.setAttribute("aria-current", "page");
+      else b.removeAttribute("aria-current");
+    });
+    $("#course-layout").hidden = room !== "course";
+    $("#room-content").hidden = room === "course";
+    if (room === "course") mainPane();
+    else if (room === "home") dashboard();
+    else if (room === "ipa") renderIPA();
+    else if (room === "docs") renderDocs();
+    else if (room === "flash")
+      $("#room-content").innerHTML =
+        roomHead(
+          "Spaced repetition",
+          "Ôn một chút, nhớ lâu hơn",
+          "Space để lật thẻ. Phím 1, 2, 3 để tự đánh giá.",
+        ) + flashView(true);
+    else renderReview();
+  }
+  function moveStep(next) {
+    halt();
+    tab = Math.max(0, Math.min(3, next));
+    prefs.steps[s.current] = tab;
+    savePrefs();
+    activity();
+    wordDetail = "";
+    mainPane();
+    window.scrollTo(0, 0);
+  }
+  function proAction(b) {
+    const action = b.dataset.pro,
+      n = Number(b.dataset.n || 0);
+    switch (action) {
+      case "home":
+        openRoom("home");
+        break;
+      case "theme":
+        prefs.theme = prefs.theme === "dark" ? "light" : "dark";
+        savePrefs();
+        render();
+        break;
+      case "focus":
+        prefs.focus = !prefs.focus;
+        savePrefs();
+        render();
+        break;
+      case "catalog":
+        catalog();
+        break;
+      case "resume":
+        clip = 0;
+        drill = 0;
+        recap = 0;
+        revealed = false;
+        wordDetail = "";
+        selectLesson(n);
+        initDrill();
+        mainPane();
+        activity();
+        break;
+      case "step":
+        moveStep(n);
+        break;
+      case "prev-step":
+        moveStep(tab - 1);
+        break;
+      case "next-step":
+        if (tab < 3) moveStep(tab + 1);
+        else {
+          if (!s.completed.includes(s.current)) s.completed.push(s.current);
+          save();
+          activity();
+          openRoom("home");
+          notify("Đã hoàn thành bài " + pad(s.current) + ".");
+        }
+        break;
+      case "clip":
+        stopSound();
+        clip = n;
+        mainPane();
+        break;
+      case "play":
+        playModel();
+        activity();
+        break;
+      case "rate":
+        rate = rate === 1 ? 0.75 : 1;
+        mainPane();
+        break;
+      case "loop":
+        loop = !loop;
+        mainPane();
+        if (sound) sound.loop = loop;
+        break;
+      case "stop":
+        stopSound();
+        break;
+      case "word":
+      case "flash-speak": {
+        const word = b.dataset.word,
+          v =
+            vocabIndex.get(keyFor(word)) ||
+            vocabIndex.get(keyFor(word.replace(/s$/, "")));
+        const ipa = IPA_DATA.find((p) =>
+          p.pair.some((w) => w.toLowerCase() === word.toLowerCase()),
+        );
+        if (ipa)
+          playFile(
+            ipa.pairAudio[
+              ipa.pair.findIndex((w) => w.toLowerCase() === word.toLowerCase())
+            ],
+          );
+        else speak(word);
+        if (action === "word") {
+          wordDetail =
+            '<div class="word-pop"><strong>' +
+            esc(word) +
+            '</strong> <span class="ipa">' +
+            esc(
+              v?.[1] ||
+                ipa?.pairIPA[
+                  ipa.pair.findIndex(
+                    (w) => w.toLowerCase() === word.toLowerCase(),
+                  )
+                ] ||
+                "",
+            ) +
+            "</span><p>" +
+            esc(
+              v?.[2] ||
+                ipa?.meanings[
+                  ipa.pair.findIndex(
+                    (w) => w.toLowerCase() === word.toLowerCase(),
+                  )
+                ] ||
+                "Nghĩa trong câu: " +
+                  (clip === 0
+                    ? cur().translation
+                    : cur().listening[clip - 1][1]),
+            ) +
+            "</p></div>";
+          $("#word-detail").innerHTML = wordDetail;
+        }
+        break;
+      }
+      case "drill":
+        halt();
+        drill = n;
+        clip = n === 1 ? 1 : 0;
+        mainPane();
+        break;
+      case "build":
+        if (!built.includes(n)) built.push(n);
+        mainPane();
+        break;
+      case "unbuild":
+        built.splice(n, 1);
+        mainPane();
+        break;
+      case "reset-build":
+        initDrill();
+        mainPane();
+        break;
+      case "check-build": {
+        const correct = built.every((v, i) => v === i),
+          answer = built.map((i) => cur().parts[i][1]).join(" ");
+        grade("builder", answer, correct ? 100 : 0);
+        activity();
+        $("#build-feedback").innerHTML =
+          '<p class="result ' +
+          (correct ? "good" : "bad") +
+          '">' +
+          (correct
+            ? "Đúng rồi. " + esc(cur().model)
+            : "Hãy nghe lại và tìm người làm trước. " + esc(cur().model)) +
+          "</p>";
+        break;
+      }
+      case "flip-pro":
+        revealed = !revealed;
+        render();
+        break;
+      case "rate-pro": {
+        if (!revealed) return;
+        if (!s.cards[b.dataset.key]) {
+          const v = cur().vocab.find((v) => keyFor(v[0]) === b.dataset.key);
+          if (v) addCard(v);
+        }
+        const c = s.cards[b.dataset.key];
+        if (!c) return;
+        s.cards[b.dataset.key] = E.schedule(c, n);
+        log(
+          "Ôn thẻ · " + c.word,
+          n === 1 ? 0 : n === 4 ? 80 : 100,
+          "Lịch ôn " + s.cards[b.dataset.key].due,
+        );
+        save();
+        activity();
+        recap = room === "flash" ? 0 : recap + 1;
+        revealed = false;
+        render();
+        break;
+      }
+      case "review-pro":
+        recap = 0;
+        revealed = false;
+        openRoom("flash");
+        break;
+      case "quick-ipa":
+        selectedIPA = n;
+        ipaGroup = IPA_DATA[n].group;
+        openRoom("ipa");
+        playFile(IPA_DATA[n].audio);
+        break;
+      case "ipa-room":
+        openRoom("ipa");
+        break;
+      case "ipa-group":
+        ipaGroup = b.dataset.group;
+        selectedIPA = IPA_DATA.findIndex((p) => p.group === ipaGroup);
+        renderIPA();
+        break;
+      case "ipa-select":
+        selectedIPA = n;
+        renderIPA();
+        playFile(IPA_DATA[n].audio);
+        activity();
+        break;
+      case "ipa-audio":
+        playFile(IPA_DATA[selectedIPA].audio);
+        break;
+      case "ipa-pair-pro":
+        playFile(IPA_DATA[selectedIPA].pairAudio[n]);
+        break;
+    }
+  }
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pro]");
+    if (b && !b.disabled) proAction(b);
+  });
+  document.addEventListener("submit", (e) => {
+    if (!e.target.matches('[data-pro-form="guided"]')) return;
+    e.preventDefault();
+    const { tokens, indices } = blanks(),
+      fd = new FormData(e.target);
+    let correct = 0;
+    guidedResult =
+      '<div class="result">' +
+      [...indices]
+        .sort((a, b) => a - b)
+        .map((i) => {
+          const input = E.norm(fd.get("w" + i) || ""),
+            want = tokens[i],
+            ok = input === want;
+          if (ok) correct++;
+          const ending =
+            !ok &&
+            /(s|ed)$/.test(want) &&
+            input === want.replace(/(ed|s)$/, "");
+          return (
+            '<p class="' +
+            (ok ? "good" : "bad") +
+            '">' +
+            esc(input) +
+            " " +
+            (ok ? "✓" : "→ " + esc(want)) +
+            (ending
+              ? " <strong>Chú ý âm cuối -" +
+                (want.endsWith("ed") ? "ed" : "s") +
+                "</strong>"
+              : "") +
+            "</p>"
+          );
+        })
+        .join("") +
+      "</div>";
+    grade(
+      "dict0",
+      tokens.map((t, i) => (indices.has(i) ? fd.get("w" + i) : t)).join(" "),
+      Math.round((correct / indices.size) * 100),
+    );
+    activity();
+    mainPane();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (
+      e.target.closest("input,textarea,select,button") ||
+      $("#modal").open ||
+      e.ctrlKey ||
+      e.metaKey ||
+      e.altKey
+    )
+      return;
+    if (room === "course" && ["ArrowLeft", "ArrowRight"].includes(e.key)) {
+      e.preventDefault();
+      moveStep(tab + (e.key === "ArrowRight" ? 1 : -1));
+    }
+    if ((room === "course" && tab === 3) || room === "flash") {
+      if (e.code === "Space") {
+        e.preventDefault();
+        revealed = !revealed;
+        render();
+      }
+      if (["1", "2", "3"].includes(e.key)) {
+        const b = $$('[data-pro="rate-pro"]')[Number(e.key) - 1];
+        if (b && !b.disabled) b.click();
+      }
+    } else if (
+      room === "course" &&
+      tab === 2 &&
+      drill === 0 &&
+      /^[1-9]$/.test(e.key)
+    ) {
+      const b = $$('[data-pro="build"]')[Number(e.key) - 1];
+      if (b) b.click();
+    }
+  });
 
   let docDebounce = null;
   function analyze(focus = false) {
@@ -1651,6 +2547,7 @@ function startEngLab() {
     node.outerHTML = ic(node.dataset.icon);
   });
   setBuilder();
+  initDrill();
   render();
   tick();
   timer = setInterval(tick, 1000);
