@@ -1,0 +1,10 @@
+231|Both unusually warm green roofs had ___ soil after a fault. (ONE WORD ONLY)|shallow|Shallow chỉ độ sâu của đất. Dried out giải thích đất đã khô.
+232|The older readers' usual ___ no longer matched the shorter daytime hours. (THREE WORDS ONLY)|subsidised bus service|Đoạn dùng clashed with a subsidised bus service để nêu trở ngại đi lại.
+233|The window routine should remain ___ when the air cleaners are alternated. (ONE WORD ONLY)|consistent|Giữ hành vi mở cửa sổ ổn định để tách tác động của máy.
+234|The smallest difference occurred among people who previously held ___. (TWO WORDS ONLY)|supervisory roles|Giữ đủ cụm supervisory roles, không nhầm với previous occupations của cả mẫu.
+235|Some batches of old bricks were rejected because they failed ___. (TWO WORDS ONLY)|safety checks|Đoạn nêu several batches failed safety checks ngay sau công đoạn phân loại.
+236|To reduce booking barriers, the district added a ___. (TWO WORDS ONLY)|telephone line|Telephone line là một kênh mới. Lễ tân sắp chuyến về là biện pháp bổ sung.
+237|When the gates remain closed in dry weather, pond water is circulated to maintain ___. (TWO WORDS ONLY)|oxygen levels|Tìm cụm to maintain oxygen levels để phân biệt với điều kiện salinity của nước lạch.
+238|Unverified transcriptions were distinguished from ___ dates. (ONE WORD ONLY)|verified|Verified đối lập với provisional ở câu kết.
+239|Interviews happened ___ in the evening than most recorded incidents. (ONE WORD ONLY)|earlier|Earlier là so sánh thời điểm trong buổi tối. Little nói về mức thay đổi của số sự cố.
+240|The proposed evaluation would control for rainfall and differences in ___. (TWO WORDS ONLY)|garden size|Garden size là biến còn lại sau rainfall trong đề xuất. Price là chính sách cần so sánh.

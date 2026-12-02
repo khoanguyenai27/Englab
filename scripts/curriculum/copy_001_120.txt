@@ -1,0 +1,120 @@
+001|Nghe và nhận ra ba phần của câu|Nghe một câu ngắn và xác định ai làm gì, với thứ gì.
+002|Phân biệt /iː/ và /ɪ/|Nghe và đọc rõ sự khác biệt giữa sheep và ship.
+003|Âm cuối /t/ và /d/|Phát âm đủ âm cuối để phân biệt seat và seed.
+004|Phân biệt /æ/ và /e/|Điều chỉnh độ mở miệng để đọc rõ bad và bed.
+005|Âm cuối của danh từ số nhiều|Nghe và đọc đuôi /s/ trong cups, /z/ trong bags.
+006|Đặt lưỡi để đọc /θ/|Phân biệt âm /θ/ trong thin với /t/ trong tin.
+007|Trọng âm trong từ hai âm tiết|Nhấn đúng âm tiết đầu trong ticket và visit.
+008|Danh từ đếm được với a và an|Chọn a hoặc an khi gọi tên một món đồ.
+009|Đại từ làm chủ ngữ|Chọn she, he, we hoặc they để chỉ đúng người.
+010|Tìm khung câu trong nội quy|Tách một dòng nội quy thư viện thành ba cụm ai, làm gì và cái gì.
+011|Động từ và tân ngữ|Xác định hành động và đối tượng của hành động trong câu.
+012|Vị trí của tính từ|Đặt từ chỉ màu sắc hoặc kích thước trước danh từ.
+013|Mô tả trạng thái với am, is, are|Chọn dạng be phù hợp khi nói ai đó sẵn sàng, bận hoặc mệt.
+014|Giới từ chỉ vị trí|Dùng in, on và under để chỉ chỗ một đồ vật.
+015|Hiện tại đơn với I, we, you và they|Kể thói quen hằng tuần bằng động từ nguyên dạng.
+016|Hiện tại đơn với he và she|Viết và đọc rõ đuôi động từ khi chủ ngữ là he hoặc she.
+017|Phủ định ở hiện tại đơn|Dùng don't và doesn't để nói về việc ai đó không làm.
+018|Câu hỏi ở hiện tại đơn|Dùng do và does để hỏi và trả lời ngắn về thói quen.
+019|Trạng từ chỉ tần suất|Đặt always, usually và never đúng vị trí trong câu.
+020|Đọc ngày và giờ trên lịch học|Tìm một hoạt động và đọc lại ngày giờ trong lịch học.
+021|Hiện tại tiếp diễn|Dùng am, is hoặc are với động từ đuôi -ing để tả việc đang xảy ra.
+022|Câu hỏi ở hiện tại tiếp diễn|Hỏi ai đó đang làm gì và dùng be để trả lời ngắn.
+023|Hiện tại đơn hay hiện tại tiếp diễn?|Nghe tin nhắn và tách thói quen khỏi hành động đang diễn ra.
+024|Quá khứ đơn với động từ có quy tắc|Kể lại một việc đã làm và chọn cách đọc đúng cho đuôi -ed.
+025|Các động từ bất quy tắc thường gặp|Dùng went, ate và bought để kể ba việc đã xảy ra.
+026|Câu hỏi và phủ định với did|Giữ động từ nguyên dạng sau did và did not.
+027|Mô tả quá khứ với was và were|Tìm người, trạng thái và địa điểm trong một đoạn nhật ký.
+028|Lời hứa và quyết định với will|Dùng will để hứa hoặc quyết định ngay lúc nói.
+029|Hỏi về kế hoạch với will và won't|Phân biệt will với won't và hỏi lại thông tin về cuộc hẹn.
+030|Luyện Speaking qua bốn mốc thời gian|Kể về việc học tiếng Anh ở hiện tại, quá khứ và tương lai.
+031|Tính từ sau động từ be|Nối chủ ngữ với các đặc điểm bằng be và and.
+032|Tính từ trước danh từ|Xếp mạo từ, tính từ và danh từ đúng thứ tự trong một cụm.
+033|Tính từ đuôi -ed và -ing|Dùng bored để tả cảm giác và boring để tả nguyên nhân gây chán.
+034|Trạng từ chỉ cách thức|Dùng clearly để nói một người trình bày như thế nào.
+035|Phân biệt good và well|Chọn good khi tả sự vật và well khi tả cách làm việc.
+036|Trạng từ chỉ mức độ|Dùng quite hoặc very trước tính từ để điều chỉnh mức độ.
+037|Giới từ at với giờ|Dùng at trước giờ cụ thể và đọc giờ đúng theo lịch.
+038|Giới từ on với ngày|Dùng on trước thứ, ngày và cụm như Friday morning.
+039|Giới từ in với tháng và năm|Dùng in cho những khoảng thời gian như tháng, năm hoặc mùa.
+040|Giới từ at và in chỉ nơi chốn|Phân biệt một điểm hẹn với vị trí bên trong một không gian.
+041|Chỉ đường với between và next to|Mô tả địa điểm nằm giữa hai mốc hoặc sát một mốc.
+042|Phân biệt to và at|Dùng to cho đích đến và at cho vị trí.
+043|So sánh hơn với đuôi -er|So sánh hai đồ vật bằng tính từ ngắn và than.
+044|So sánh hơn với more|Dùng more với tính từ dài để so sánh hai lựa chọn.
+045|So sánh bất quy tắc với better và worse|Chuyển good và bad sang dạng so sánh hơn.
+046|So sánh nhất trong một nhóm|Chọn một vật đứng đầu về một đặc điểm bằng the và dạng so sánh nhất.
+047|So sánh bằng với as … as|Diễn đạt hai vật có cùng độ dài hoặc mức độ.
+048|So sánh số lượng với fewer và less|Dùng fewer cho vật đếm được và less cho lượng không đếm được.
+049|Diễn đạt khả năng với can|Dùng can với động từ nguyên dạng để nói về khả năng hiện tại.
+050|Khả năng trong quá khứ với could|Kể việc mình đã có thể làm ở một giai đoạn trước đây.
+051|Lời nhờ lịch sự với could|Dùng could để gợi ý hoặc hỏi nhờ giúp đỡ.
+052|Đưa lời khuyên với should|Dùng should khi đề xuất việc người nghe nên làm.
+053|Nêu quy định với must|Dùng must để diễn đạt nghĩa vụ bắt buộc.
+054|Phân biệt must not và do not have to|Nhận ra khi nào một việc bị cấm và khi nào việc đó là tùy chọn.
+055|Nghĩa vụ với have to và has to|Chọn have to hoặc has to theo chủ ngữ.
+056|Nêu khả năng chưa chắc với might|Dùng might để nêu một khả năng, chẳng hạn tàu có thể đến muộn.
+057|Mô tả xu hướng tăng trên biểu đồ|Dùng from và to để nêu giá trị đầu và cuối.
+058|Mô tả mức giảm với by và to|Phân biệt mức giảm với giá trị còn lại cuối kỳ.
+059|So sánh hai nhóm trên biểu đồ|Dùng more … than để so thời lượng đọc giữa hai nhóm.
+060|Viết nhận xét tổng quan cho biểu đồ|Dùng Overall để nêu xu hướng hoặc lựa chọn nổi bật nhất.
+061|Mệnh đề quan hệ với who · Nói rõ về người|Dùng who để cho biết bạn đang nói đến người nào.
+062|Mệnh đề quan hệ với which · Nói rõ về vật|Dùng which để xác định đồ vật và tránh lặp lại it.
+063|Mệnh đề quan hệ với that|Dùng that để xác định một người hoặc một vật trong câu.
+064|Mệnh đề quan hệ với where|Dùng where để gắn một hoạt động với địa điểm.
+065|Mệnh đề quan hệ với whose|Dùng whose để diễn đạt quan hệ sở hữu.
+066|Who làm chủ ngữ trong mệnh đề quan hệ|Xác định khi nào who đã đảm nhiệm vai trò chủ ngữ.
+067|Lược bỏ đại từ quan hệ làm tân ngữ|Lược that khi danh từ được nhắc đến nhận hành động trong mệnh đề phụ.
+068|Thông tin bổ sung về người với who|Dùng cặp dấu phẩy để thêm thông tin về một người đã xác định.
+069|Thông tin bổ sung về vật với which|Dùng which giữa hai dấu phẩy để bổ sung thông tin về một vật.
+070|Tìm động từ chính trong câu dài|Tạm tách mệnh đề quan hệ để tìm khung câu chính.
+071|Rút gọn mệnh đề quan hệ với -ing|Dùng cụm -ing để mô tả người đang thực hiện hành động.
+072|Rút gọn mệnh đề quan hệ bị động|Dùng phân từ quá khứ để mô tả vật nhận hành động.
+073|Bị động ở hiện tại đơn|Mô tả một công việc lặp lại bằng am, is hoặc are và phân từ quá khứ.
+074|Bị động ở quá khứ đơn|Dùng was hoặc were để thuật lại việc đã xảy ra.
+075|Bị động ở hiện tại tiếp diễn|Dùng be being để mô tả công việc đang được thực hiện.
+076|Bị động ở hiện tại hoàn thành|Dùng have hoặc has been để nói về kết quả đã có.
+077|Bị động với will|Dùng will be và phân từ quá khứ để nêu việc sẽ được thực hiện.
+078|Bị động sau động từ khuyết thiếu|Dùng can be hoặc must be để nêu khả năng hay yêu cầu.
+079|Nêu người thực hiện trong câu bị động|Dùng by khi cần cho người đọc biết ai thực hiện hành động.
+080|Đọc quy trình có câu bị động|Theo dõi thứ tự các công đoạn từ đối tượng được xử lý.
+081|Câu điều kiện loại 1|Nêu điều có thể xảy ra và kết quả dự kiến trong tương lai.
+082|Đổi thứ tự hai vế điều kiện|Đặt vế kết quả trước và vẫn giữ dạng hiện tại sau if.
+083|Điều kiện ngoại lệ với unless|Dùng unless để diễn đạt trường hợp ngoại lệ.
+084|Câu điều kiện loại 2|Dùng dạng quá khứ và would để nói về tình huống giả định.
+085|Lời khuyên với If I were you|Đặt mình vào vị trí người nghe để đưa ra lời khuyên.
+086|Điều kiện có thật và giả định|Chọn will hay would theo khả năng xảy ra của điều kiện.
+087|Dạng -ing sau enjoy|Dùng enjoy với một hoạt động ở dạng -ing.
+088|Động từ nguyên mẫu sau decide|Dùng decide to để nêu hành động đã chọn.
+089|Dạng -ing sau giới từ|Dùng interested in và dạng -ing để nói về mối quan tâm.
+090|Diễn đạt mục đích với to|Dùng to và động từ nguyên dạng để giải thích mục đích.
+091|Tương phản giữa hai câu với however|Nối hai nhận xét trái chiều bằng however và dấu câu phù hợp.
+092|Nối hai ý trái chiều với but|Dùng but để đặt hai đặc điểm tương phản trong cùng một câu.
+093|Nhượng bộ với although|Đặt một trở ngại trước điều vẫn đúng dù có trở ngại đó.
+094|Nhượng bộ với despite|Dùng despite trước cụm danh từ hoặc hoạt động dạng -ing.
+095|Nhượng bộ với in spite of|Giữ đầy đủ in spite of trước thông tin nhượng bộ.
+096|Đối chiếu hai nhóm với whereas|Đặt hai thói quen hoặc đặc điểm khác nhau cạnh nhau.
+097|Dùng while để đối chiếu|Nhận ra khi nào while diễn đạt tương phản giữa hai nhóm.
+098|Chuyển sang ý đối lập với in contrast|Dùng in contrast để mở câu so sánh với ý trước.
+099|Nêu nguyên nhân bằng mệnh đề với because|Dùng because trước một ý có đủ chủ ngữ và động từ.
+100|Nêu nguyên nhân bằng cụm từ với because of|Dùng because of để gắn kết quả với một nguyên nhân dạng cụm.
+101|Dẫn đến kết luận với therefore|Nối một sự kiện với hệ quả hợp lý trong câu tiếp theo.
+102|Nêu hệ quả với as a result|Giới thiệu điều xảy ra do nguyên nhân đã nêu.
+103|Nối nguyên nhân và kết quả với so|Dùng so giữa nguyên nhân và kết quả trong một câu.
+104|Diễn đạt tác động với lead to|Dùng lead to trước một kết quả dưới dạng cụm từ.
+105|Phân biệt result in và result from|Chọn đúng hướng liên hệ giữa nguyên nhân và hệ quả.
+106|Bổ sung luận điểm với moreover|Thêm một luận điểm cùng hướng để củng cố nhận xét.
+107|Bổ sung thông tin với in addition|Mở câu mới bằng in addition và phân biệt với in addition to.
+108|Vị trí của also|Đặt also đúng chỗ với động từ thường và với be.
+109|Minh họa nhận xét bằng for example|Dùng for example để đưa một trường hợp cụ thể.
+110|Liệt kê ví dụ với such as|Dùng such as trước ví dụ có hình thức song song.
+111|Viết lại important bằng essential|Chọn từ gần nghĩa và giữ đúng mức độ cần thiết.
+112|Viết lại people bằng residents|Gọi đúng nhóm người dựa trên thông tin về nơi sống.
+113|Viết lại xu hướng tăng với rise|Đổi increase thành rise và giữ đúng thì.
+114|Viết lại xu hướng giảm với fall|Dùng fall hoặc fell và giữ đúng đối tượng thay đổi.
+115|Danh từ hóa khi mô tả biểu đồ|Chuyển increased sharply thành a sharp increase mà vẫn giữ ý.
+116|Đổi câu chủ động sang bị động|Đưa đối tượng nhận hành động lên đầu và giữ thì của câu.
+117|Đổi câu bị động sang chủ động|Đưa người thực hiện lên đầu và giữ thời điểm đã nêu.
+118|Viết lại mệnh đề because bằng because of|Chuyển mệnh đề chỉ nguyên nhân thành cụm danh từ.
+119|Viết lại mệnh đề although bằng despite|Chuyển mệnh đề nhượng bộ thành cụm phù hợp với despite.
+120|Viết lại nhận xét về số liệu|Đổi cách diễn đạt nhưng giữ đại lượng, chiều biến động và các mốc.

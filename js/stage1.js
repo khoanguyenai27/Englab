@@ -1,9 +1,9 @@
 window.STAGE_1 = [
   {
     "id": 1,
-    "title": "Nghe khung câu đầu tiên",
+    "title": "Nghe và nhận ra ba phần của câu",
     "skill": "Nghe",
-    "goal": "Nghe một câu gọi đồ uống và chỉ ra ai làm gì, với thứ gì.",
+    "goal": "Nghe một câu ngắn và xác định ai làm gì, với thứ gì.",
     "intro": [
       "Hãy hình dung bạn đang ăn sáng. Bạn muốn nói mình uống gì. Khi nói tiếng Việt, ta có thể đáp gọn “trà nóng”. Để tự giới thiệu thói quen bằng một câu tiếng Anh, hãy đưa người uống lên đầu, đặt hành động ngay sau đó rồi mới nói đến đồ uống.",
       "Nghe mẫu một lượt, bàn tay lần lượt chạm ba nhịp: I | drink | hot tea. Mỗi nhịp mang một ý, nên hai từ hot tea vẫn ở chung nhịp. Nghe chậm rồi tự hỏi “Ai?”, “Làm gì?”, “Uống thứ gì?”. Cuối cùng đọc liền cả câu một hơi."
@@ -119,9 +119,9 @@ window.STAGE_1 = [
   },
   {
     "id": 2,
-    "title": "Hai âm trong sheep và ship",
+    "title": "Phân biệt /iː/ và /ɪ/",
     "skill": "Phát âm",
-    "goal": "Phân biệt /iː/ trong sheep với /ɪ/ trong ship khi nghe một câu ở nông trại hay bến tàu.",
+    "goal": "Nghe và đọc rõ sự khác biệt giữa sheep và ship.",
     "intro": [
       "Trên đường đi, người bên cạnh chỉ ra cửa sổ. Bạn nghe sheep thì nhìn về đồng cỏ; nghe ship thì nhìn về mặt nước. Hai từ cùng bắt đầu bằng /ʃ/ và kết thúc bằng /p/. Chỗ quyết định nghĩa nằm ở giữa.",
       "Với /iː/, đưa lưỡi cao về phía trước, môi hơi dàn ngang rồi giữ âm đều. Với /ɪ/, thả lỏng môi và hạ lưỡi một chút, kết thúc gọn hơn. Đọc sheep rồi ship trước gương. Đừng chỉ tăng tốc, vì vị trí của lưỡi cũng giúp người nghe phân biệt."
@@ -237,9 +237,9 @@ window.STAGE_1 = [
   },
   {
     "id": 3,
-    "title": "Giữ âm cuối trong seat và seed",
+    "title": "Âm cuối /t/ và /d/",
     "skill": "Phát âm",
-    "goal": "Giữ được /t/ và /d/ cuối từ để người nghe phân biệt chỗ ngồi với hạt giống.",
+    "goal": "Phát âm đủ âm cuối để phân biệt seat và seed.",
     "intro": [
       "Bạn đang nghe hướng dẫn trên xe. Seat là chỗ ngồi, còn seed là hạt giống. Cả hai đều bắt đầu bằng /s/ và có /iː/. Người nghe dựa vào cách bạn kết thúc từ và độ dài của âm đứng trước để nhận ra ý.",
       "Đọc seat rồi seed. Với cả hai từ, chạm đầu lưỡi vào gờ lợi ngay sau răng trên để chặn hơi. Ở seat, ngắt nguyên âm sớm hơn; ở seed, giữ nguyên âm lâu hơn một chút rồi mới chặn. Âm cuối khi nói tự nhiên có thể rất nhẹ, không cần bật mạnh."
@@ -355,9 +355,9 @@ window.STAGE_1 = [
   },
   {
     "id": 4,
-    "title": "Mở miệng với bad và bed",
+    "title": "Phân biệt /æ/ và /e/",
     "skill": "Phát âm",
-    "goal": "Phân biệt âm giữa của bad và bed, rồi đọc rõ bed khi hỏi về chỗ ngủ.",
+    "goal": "Điều chỉnh độ mở miệng để đọc rõ bad và bed.",
     "intro": [
       "Ở nhà nghỉ, bed gọi tên chiếc giường. Nếu há miệng quá rộng, người nghe có thể nghe thành bad, nghĩa là tệ. Hãy so hai từ này khi đặt phòng, vì chúng có cùng âm đầu /b/ và âm cuối /d/.",
       "Đặt nhẹ ngón tay dưới cằm. Nói bed /bed/ với miệng mở vừa và lưỡi hướng ra trước. Chuyển sang bad /bæd/: hạ hàm thêm một chút, để mặt lưỡi thấp hơn. Giữ hai đầu của từ như cũ, chỉ đổi độ mở ở giữa."
@@ -473,9 +473,9 @@ window.STAGE_1 = [
   },
   {
     "id": 5,
-    "title": "Nghe đuôi số nhiều /s/ và /z/",
+    "title": "Âm cuối của danh từ số nhiều",
     "skill": "Phát âm",
-    "goal": "Nghe và đọc phần cuối của cups, bags khi đếm đồ trong một đơn hàng.",
+    "goal": "Nghe và đọc đuôi /s/ trong cups, /z/ trong bags.",
     "intro": [
       "Bạn chuẩn bị một đơn hàng nhỏ. One cup là một chiếc cốc; two cups là hai chiếc. Người nghe vẫn cần nghe phần cuối cups, ngay cả khi bạn đã nói two. Hãy đọc cup, dừng một nhịp, rồi đọc cups.",
       "Chạm tay nhẹ vào cổ. Sau /p/ trong cup, để hơi xì thành /s/ trong cups. Sau /ɡ/ trong bag, cho cổ rung khi nói /z/ trong bags. Chính âm cuối của từ gốc giúp chọn cách đọc. Cả cups và bags vẫn chỉ có một nhịp."
@@ -591,9 +591,9 @@ window.STAGE_1 = [
   },
   {
     "id": 6,
-    "title": "Đầu lưỡi trong thin và tin",
+    "title": "Đặt lưỡi để đọc /θ/",
     "skill": "Phát âm",
-    "goal": "Phân biệt /θ/ và /t/ để đọc đúng thin khi mô tả một tờ giấy.",
+    "goal": "Phân biệt âm /θ/ trong thin với /t/ trong tin.",
     "intro": [
       "Trong lớp vẽ, thin dùng để tả giấy mỏng. Tin là cái hộp thiếc. So sánh thin và tin: phần /ɪn/ phía sau giống nhau. Khác biệt nằm ở luồng hơi ngay đầu từ, trước khi bạn nói phần còn lại.",
       "Cho đầu lưỡi nhô nhẹ giữa hai hàm răng rồi thổi hơi liên tục để tạo /θ/. Thử kéo dài riêng phần đầu của thin. Với /t/ trong tin, giấu đầu lưỡi sau răng trên, chạm gờ lợi, chặn hơi rồi nhả một lần. Đổi qua lại chậm trước khi đưa thin vào câu."
@@ -709,9 +709,9 @@ window.STAGE_1 = [
   },
   {
     "id": 7,
-    "title": "Nhấn đúng nhịp của ticket",
+    "title": "Trọng âm trong từ hai âm tiết",
     "skill": "Phát âm",
-    "goal": "Nghe và giữ nhịp mạnh đầu tiên trong ticket và visit khi nói ở ga tàu.",
+    "goal": "Nhấn đúng âm tiết đầu trong ticket và visit.",
     "intro": [
       "Bạn tới ga và muốn mua vé. Ticket có hai nhịp, với nhịp đầu rõ hơn. Trong cách ghi /ˈtɪkɪt/, dấu ˈ nằm ngay trước nhịp được nhấn. Dùng tay gõ một nhịp rõ và một nhịp nhẹ khi nghe từ này.",
       "Đọc riêng ticket trước, rồi đặt vào a ticket. Phần a lướt nhẹ, nhịp nổi bật vẫn ở đầu ticket. Áp dụng cách nghe hai nhịp cho visit /ˈvɪzɪt/. Khi ghép lại thành câu, đừng ngừng giữa hai nhịp của cùng một từ."
@@ -827,9 +827,9 @@ window.STAGE_1 = [
   },
   {
     "id": 8,
-    "title": "Gọi tên đồ vật với a và an",
+    "title": "Danh từ đếm được với a và an",
     "skill": "Ngữ pháp",
-    "goal": "Tìm từ gọi tên đồ vật và chọn a hoặc an khi mua một món.",
+    "goal": "Chọn a hoặc an khi gọi tên một món đồ.",
     "intro": [
       "Nhìn vào giỏ hàng, bạn có thể chỉ vào một quả táo hoặc một quả chuối. Apple và banana là những từ gọi tên đồ vật; sách học gọi chúng là danh từ. Khi lần đầu nói đến một món đếm được, đặt a hoặc an trước tên món đó.",
       "Hãy nghe âm ngay sau chỗ trống. Apple bắt đầu bằng âm mở /æ/, nên ghép an apple. Banana bắt đầu bằng âm /b/, nên ghép a banana. Nối nhẹ an với apple. Nếu thêm từ miêu tả, nghe lại âm đứng sát a hoặc an: a red apple."
@@ -945,9 +945,9 @@ window.STAGE_1 = [
   },
   {
     "id": 9,
-    "title": "Chọn người làm việc trong câu",
+    "title": "Đại từ làm chủ ngữ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng she, he, we hoặc they để người nghe biết bạn đang nói về ai.",
+    "goal": "Chọn she, he, we hoặc they để chỉ đúng người.",
     "intro": [
       "Bạn đang giới thiệu những người ở thư viện. Khi đã nhắc tên Lan, lần kế có thể gọi cô ấy là she; với Nam, có thể dùng he. Khi nói về Lan và Nam cùng nhau, dùng they. Những từ nhỏ này đứng ở vị trí người thực hiện việc trong câu.",
       "Đếm người rồi nhìn xem có mình trong nhóm hay không. We bao gồm người đang nói; they chỉ nhóm người mà người nói đang nhắc tới. Nhìn tiếp sang từ chỉ hành động: với việc làm thường xuyên, she reads còn they read."
@@ -1063,9 +1063,9 @@ window.STAGE_1 = [
   },
   {
     "id": 10,
-    "title": "Đọc một dòng trong nội quy",
+    "title": "Tìm khung câu trong nội quy",
     "skill": "Đọc tài liệu",
-    "goal": "Nghe rồi gạch đúng ba cụm “ai – làm gì – cái gì” trong một dòng hướng dẫn ở thư viện.",
+    "goal": "Tách một dòng nội quy thư viện thành ba cụm ai, làm gì và cái gì.",
     "intro": [
       "Một bảng ở thư viện có dòng ngắn về việc trả sách. Trước khi tra từng chữ, hãy tìm nhóm người được nói tới, việc họ làm và món đồ liên quan. Nhờ vậy, bạn có thể kể lại nội dung của dòng chữ ngay khi chỉ hiểu ba cụm chính.",
       "Nghe câu mẫu khi chưa nhìn chữ. Ghi nháp một từ cho mỗi câu hỏi “Ai?”, “Làm gì?”, “Thứ gì?”. Mở phần tách câu để kiểm tra. Nghe lại riêng đuôi của students và books rồi đọc liền cả dòng."
@@ -1181,9 +1181,9 @@ window.STAGE_1 = [
   },
   {
     "id": 11,
-    "title": "Tìm việc làm và vật nhận tác động",
+    "title": "Động từ và tân ngữ",
     "skill": "Ngữ pháp",
-    "goal": "Chỉ ra ai làm, làm gì và làm việc đó với vật nào trong một câu hướng dẫn.",
+    "goal": "Xác định hành động và đối tượng của hành động trong câu.",
     "intro": [
       "Trước giờ học, bạn ghi lại hai việc mình tự làm. Hãy hình dung một cuốn vở đang đóng. Khi bạn mở vở, open là việc tay bạn làm, còn my notebook là thứ bạn mở. Đọc cả cụm open my notebook một nhịp để hai ý đi liền nhau.",
       "Dựng câu từ trái sang phải. Chọn người làm trước, đặt việc làm ngay sau người ấy, rồi hỏi ‘Mở cái gì?’ để tìm phần cuối. Thử thay my notebook bằng my bag và giữ nguyên hai phần đầu. Bạn vừa tạo một câu mới chỉ bằng cách thay vật được mở."
@@ -1298,9 +1298,9 @@ window.STAGE_1 = [
   },
   {
     "id": 12,
-    "title": "Đặt từ miêu tả đúng chỗ",
+    "title": "Vị trí của tính từ",
     "skill": "Ngữ pháp",
-    "goal": "Nói và viết được cụm chỉ màu hoặc kích thước ngay trước tên đồ vật.",
+    "goal": "Đặt từ chỉ màu sắc hoặc kích thước trước danh từ.",
     "intro": [
       "Tại quầy đồ thất lạc có hai chiếc túi. Muốn chỉ chiếc màu xanh, bạn gọi nó là a blue bag. Trong tiếng Việt ta nói ‘một chiếc túi xanh’. Khi chuyển sang tiếng Anh, hãy gọi màu trước rồi mới gọi tên đồ vật.",
       "Bắt đầu với bag. Đặt blue vào phía trước để thành blue bag, rồi thêm a vì đây là một chiếc túi. Đặt cả cụm vào sau I have. Nếu có hai chiếc, đổi a thành two và thêm s vào bag. Blue giữ nguyên."
@@ -1419,9 +1419,9 @@ window.STAGE_1 = [
   },
   {
     "id": 13,
-    "title": "Nối người với trạng thái bằng am, is, are",
+    "title": "Mô tả trạng thái với am, is, are",
     "skill": "Ngữ pháp",
-    "goal": "Chọn am, is hoặc are khi báo ai đó đã sẵn sàng, đang mệt hoặc đang bận.",
+    "goal": "Chọn dạng be phù hợp khi nói ai đó sẵn sàng, bận hoặc mệt.",
     "intro": [
       "Trước giờ thuyết trình, bạn nhắn ‘Tôi sẵn sàng rồi’. Trong tiếng Anh, I và ready cần một chiếc cầu nối ở giữa. Đọc cả cụm I am ready. Ready cho biết bạn thế nào, còn am giúp cả dòng thành một câu.",
       "Chọn chiếc cầu theo người đứng đầu. Ghép I với am, he/she/it hoặc một tên người với is, và you/we/they với are. Bạn cũng dùng are khi nói về hai người trở lên. Thay riêng người và chiếc cầu, giữ nguyên ready để nghe sự khác nhau."
@@ -1541,9 +1541,9 @@ window.STAGE_1 = [
   },
   {
     "id": 14,
-    "title": "Chỉ vị trí bằng in, on và under",
+    "title": "Giới từ chỉ vị trí",
     "skill": "Ngữ pháp",
-    "goal": "Mô tả vị trí của một đồ vật khi người nghe cần tìm nó.",
+    "goal": "Dùng in, on và under để chỉ chỗ một đồ vật.",
     "intro": [
       "Bạn đang giúp một người bạn tìm chùm chìa khóa. Hãy hình dung ba chỗ khác nhau. Chìa khóa nằm bên trong túi thì dùng in the bag, nằm trên mặt bàn thì dùng on the desk, nằm phía dưới ghế thì dùng under the chair.",
       "Nói tên vật trước, chọn is cho một vật hoặc are cho nhiều vật, sau đó mới chỉ chỗ. Thử đặt bút thật ở ba vị trí khác nhau, mỗi lần di chuyển chỉ đổi cụm vị trí trong The pen is …"
@@ -1658,9 +1658,9 @@ window.STAGE_1 = [
   },
   {
     "id": 15,
-    "title": "Kể thói quen với I, we, you, they",
+    "title": "Hiện tại đơn với I, we, you và they",
     "skill": "Ngữ pháp",
-    "goal": "Dùng dạng gốc của động từ để kể một việc lặp lại trong tuần.",
+    "goal": "Kể thói quen hằng tuần bằng động từ nguyên dạng.",
     "intro": [
       "Bạn và một người bạn cùng đi xe buýt đến lớp hầu như mỗi ngày. Khi kể nếp sinh hoạt ấy, dùng hiện tại đơn. Bắt đầu bằng We, thêm take rồi nói rõ phương tiện. Có thể đặt every morning ở cuối để người nghe biết việc lặp lại khi nào.",
       "Đổi We thành I, You hoặc They, vẫn đọc take. Sau bốn từ chỉ người này, động từ chỉ việc làm ở dạng gốc. Hãy đổi cả cụm take the bus thành walk to school để luyện một thói quen khác."
@@ -1780,9 +1780,9 @@ window.STAGE_1 = [
   },
   {
     "id": 16,
-    "title": "Nghe và viết đuôi động từ sau he, she",
+    "title": "Hiện tại đơn với he và she",
     "skill": "Phát âm",
-    "goal": "Đổi chủ ngữ sang he hoặc she và giữ được âm đuôi của động từ khi nói.",
+    "goal": "Viết và đọc rõ đuôi động từ khi chủ ngữ là he hoặc she.",
     "intro": [
       "Bạn kể ‘Tôi làm việc ở nhà’ bằng I work at home. Khi kể cùng việc ấy về chị mình, đổi I thành She và gắn s vào work. Người nghe sẽ bắt được một tiếng xì rất ngắn ở cuối works.",
       "Thử đặt ngón tay lên cổ. Works kết thúc bằng /s/ sau /k/. Reads kết thúc bằng /z/ sau /d/, cổ rung nhẹ. Với watches, miệng cần thêm một nhịp /ɪz/ sau âm /tʃ/. Tập theo từng cặp I work / she works, I read / she reads, I watch / she watches."
@@ -1902,9 +1902,9 @@ window.STAGE_1 = [
   },
   {
     "id": 17,
-    "title": "Nói việc mình không làm",
+    "title": "Phủ định ở hiện tại đơn",
     "skill": "Ngữ pháp",
-    "goal": "Dùng don't và doesn't để sửa lại một nhận định sai về thói quen.",
+    "goal": "Dùng don't và doesn't để nói về việc ai đó không làm.",
     "intro": [
       "Một người bạn rót cà phê cho bạn vì nghĩ sáng nào bạn cũng uống. Bạn có thể nói I don't drink coffee. Đặt don't ngay trước việc mình không làm. Don't là cách nói gọn của do not.",
       "Khi đổi người đứng đầu, chọn lại từ phủ định. I/we/you/they dùng don't. He/she hoặc một tên người dùng doesn't, dạng gọn của does not. Đuôi chỉ một người đã nằm trong does, vì vậy động từ ngay sau nó trở về dạng gốc drink."
@@ -2024,9 +2024,9 @@ window.STAGE_1 = [
   },
   {
     "id": 18,
-    "title": "Hỏi về thói quen với do và does",
+    "title": "Câu hỏi ở hiện tại đơn",
     "skill": "Ngữ pháp",
-    "goal": "Đặt một câu hỏi có hoặc không và trả lời gọn về việc hằng ngày.",
+    "goal": "Dùng do và does để hỏi và trả lời ngắn về thói quen.",
     "intro": [
       "Bạn dẫn một người bạn mới ra trạm xe và muốn biết bạn ấy có đi tuyến này mỗi ngày không. Với câu kể You take this bus, hãy thêm Do vào đầu và đọc Do you take this bus? Thứ tự you take phía sau vẫn như cũ.",
       "Nếu hỏi về Mai, bắt đầu bằng Does, sau đó là Mai rồi đến take ở dạng gốc. Khi trả lời ngắn, mượn lại từ ở đầu câu hỏi. Nếu người được hỏi là Mai, có thể đáp Yes, she does hoặc No, she doesn't."
@@ -2146,9 +2146,9 @@ window.STAGE_1 = [
   },
   {
     "id": 19,
-    "title": "Nói mức độ thường xuyên",
+    "title": "Trạng từ chỉ tần suất",
     "skill": "Ngữ pháp",
-    "goal": "Đặt always, usually và never vào câu để kể chính xác một thói quen.",
+    "goal": "Đặt always, usually và never đúng vị trí trong câu.",
     "intro": [
       "Hãy nhìn lại bốn buổi học gần đây. Nếu bạn mang vở cả bốn buổi và đó là thói quen cố định, thử nói I always bring my notebook. Thường làm, thỉnh thoảng có ngoại lệ thì dùng usually. Không lần nào làm thì dùng never.",
       "Đầu tiên tìm từ chỉ việc làm như bring, read hay walk. Trong mẫu câu ngắn của bài này, đặt always, usually hoặc never ngay trước từ đó. Nếu từ nối là am, is hoặc are, đặt từ chỉ tần suất sau nó. So sánh I usually walk với I am usually early."
@@ -2268,9 +2268,9 @@ window.STAGE_1 = [
   },
   {
     "id": 20,
-    "title": "Đọc lịch học và tìm đúng giờ",
+    "title": "Đọc ngày và giờ trên lịch học",
     "skill": "Đọc tài liệu",
-    "goal": "Tìm đúng hoạt động, ngày và giờ trong một lịch học ngắn rồi đọc lại thành câu.",
+    "goal": "Tìm một hoạt động và đọc lại ngày giờ trong lịch học.",
     "intro": [
       "Trên bảng thông báo có hai lớp khác nhau vào cùng một ngày. Trước khi nhìn số giờ, hãy gạch chân tên lớp trong câu hỏi. Sau đó tìm đúng dòng có tên ấy. Đọc đến cuối dòng để gom cả ngày lẫn giờ; số ở dòng kế tiếp thuộc lớp khác.",
       "Khi chuyển một dòng lịch thành câu, dùng on trước ngày cụ thể như on Monday và at trước giờ đồng hồ như at nine. Lịch cố định dùng hiện tại đơn. Một lớp là một việc riêng lẻ, nên The class starts có s ở cuối starts."
@@ -2390,9 +2390,9 @@ window.STAGE_1 = [
   },
   {
     "id": 21,
-    "title": "Nói việc đang diễn ra",
+    "title": "Hiện tại tiếp diễn",
     "skill": "Ngữ pháp",
-    "goal": "Nhìn một hành động trước mắt và nói ai đang làm gì bằng am, is hoặc are cùng một từ có đuôi -ing.",
+    "goal": "Dùng am, is hoặc are với động từ đuôi -ing để tả việc đang xảy ra.",
     "intro": [
       "Bạn nhìn thấy Mai đang xếp sách vào túi. Nếu chụp ảnh ngay lúc này, bức ảnh sẽ có Mai và động tác xếp sách. Để kể lại bức ảnh bằng tiếng Anh, nói tên người trước, rồi ghép is với packing.",
       "Thử thay người trong bức ảnh. Nói I am packing, Mai is packing, rồi We are packing. Giữ nguyên packing, chỉ đổi am, is, are theo người thực hiện. Cuối cùng thêm vật được xếp vào túi.",
@@ -2508,9 +2508,9 @@ window.STAGE_1 = [
   },
   {
     "id": 22,
-    "title": "Hỏi và trả lời về lúc này",
+    "title": "Câu hỏi ở hiện tại tiếp diễn",
     "skill": "Ngữ pháp",
-    "goal": "Hỏi người khác có đang làm một việc hay không và trả lời ngắn bằng am, is hoặc are.",
+    "goal": "Hỏi ai đó đang làm gì và dùng be để trả lời ngắn.",
     "intro": [
       "Bạn đứng ở bến xe và gọi cho một người bạn. Muốn biết bạn ấy có đang đợi ở cổng không, hãy bắt đầu từ câu kể You are waiting at the gate. Đưa are ra trước you và lên giọng nhẹ ở cuối câu hỏi.",
       "Để nói mình đang làm một việc khác, đặt not ngay sau am, is hoặc are. Nói trọn I am not waiting, sau đó thêm nơi chốn. Khi đáp ngắn, giữ từ tương ứng với người trả lời. Are you waiting? có thể đáp Yes, I am."
@@ -2625,9 +2625,9 @@ window.STAGE_1 = [
   },
   {
     "id": 23,
-    "title": "Nghe thói quen và việc đang làm",
+    "title": "Hiện tại đơn hay hiện tại tiếp diễn?",
     "skill": "Nghe",
-    "goal": "Nghe một tin nhắn hai câu và phân biệt việc thường làm với việc đang xảy ra.",
+    "goal": "Nghe tin nhắn và tách thói quen khỏi hành động đang diễn ra.",
     "intro": [
       "Mai thường đạp xe đi học nhưng sáng nay xe bị hỏng. Trong tin nhắn, Mai có thể kể cả hai việc. Nghe lượt đầu chỉ để tìm usually, every day hoặc right now. Nói thầm “thường” hay “lúc này” sau mỗi câu.",
       "Ở lượt hai, nghe phần chỉ hành động. Với I, việc thường làm có thể nói I cycle. Việc đang làm có thêm am và đuôi -ing, như I am walking. Đừng chọn thì chỉ vì thấy today. Hãy tự hỏi người nói đang kể thói quen hay tả một việc đang diễn ra."
@@ -2747,9 +2747,9 @@ window.STAGE_1 = [
   },
   {
     "id": 24,
-    "title": "Kể việc đã xong với -ed",
+    "title": "Quá khứ đơn với động từ có quy tắc",
     "skill": "Phát âm",
-    "goal": "Kể một việc đã làm hôm qua và đọc đuôi -ed theo âm cuối của động từ.",
+    "goal": "Kể lại một việc đã làm và chọn cách đọc đúng cho đuôi -ed.",
     "intro": [
       "Tối nay bạn kể lại việc lau bàn sáng qua. Giữ người và đồ vật trong câu I clean the table, đổi clean thành cleaned rồi thêm yesterday. Cùng một dạng cleaned dùng được với I, Mai và we.",
       "Nghe âm cuối của từ gốc. Sau /t/ hoặc /d/, đuôi -ed thêm hẳn một nhịp /ɪd/ như waited. Sau âm không rung ở cổ như /k/ trong walk, đuôi đọc /t/. Sau âm rung như /n/ trong clean, đuôi đọc /d/. Đặt tay lên cổ khi đọc riêng /k/ và /n/ để cảm nhận.",
@@ -2870,9 +2870,9 @@ window.STAGE_1 = [
   },
   {
     "id": 25,
-    "title": "Hôm qua đã đi, ăn và mua gì?",
+    "title": "Các động từ bất quy tắc thường gặp",
     "skill": "Ngữ pháp",
-    "goal": "Dùng went, ate và bought để kể ba việc cụ thể đã xảy ra.",
+    "goal": "Dùng went, ate và bought để kể ba việc đã xảy ra.",
     "intro": [
       "Bạn gửi ảnh chuyến đi chợ hôm qua. Ba việc trong ảnh là đi chợ, ăn trưa và mua xoài. Một số từ tiếng Anh đổi sang một dạng khác khi kể chuyện cũ. Học theo cặp go → went, eat → ate, buy → bought.",
       "Chọn một cặp rồi giữ nguyên phần sau. Tập nói I buy fruit và Yesterday I bought fruit. Đổi người thành my sister vẫn dùng bought. Học trọn cụm bought fruit sẽ giúp bạn kể được một việc thật ngay lập tức."
@@ -2992,9 +2992,9 @@ window.STAGE_1 = [
   },
   {
     "id": 26,
-    "title": "Dùng did để hỏi chuyện hôm qua",
+    "title": "Câu hỏi và phủ định với did",
     "skill": "Ngữ pháp",
-    "goal": "Hỏi một việc đã xảy ra chưa và phủ nhận bằng did not hoặc didn't cùng từ chỉ hành động ở dạng gốc.",
+    "goal": "Giữ động từ nguyên dạng sau did và did not.",
     "intro": [
       "Bạn thấy chiếc vé xe cũ và muốn biết hôm qua Nam có đi xe buýt không. Bắt đầu bằng Did, thêm người được hỏi, rồi dùng từ quen thuộc take. Nói Did Nam take the bus yesterday?",
       "Did đã mang ý quá khứ. Dù câu kể là Nam took the bus, khi hỏi hoặc thêm didn't, hãy trở về take. Tập một chuỗi ngắn để quen miệng. Nam took the bus. Did Nam take the bus? Nam didn't take the bus."
@@ -3114,9 +3114,9 @@ window.STAGE_1 = [
   },
   {
     "id": 27,
-    "title": "Đọc nhật ký với was và were",
+    "title": "Mô tả quá khứ với was và were",
     "skill": "Đọc tài liệu",
-    "goal": "Tìm người, trạng thái hoặc địa điểm trong một trang nhật ký ngắn có was và were.",
+    "goal": "Tìm người, trạng thái và địa điểm trong một đoạn nhật ký.",
     "intro": [
       "Một dòng nhật ký có thể chỉ ghi nơi bạn ở, hoặc bạn cảm thấy ra sao. Để nói về hôm qua, đổi I am ở hiện tại thành I was. Với we, đổi We are thành We were. Sau was hoặc were có thể đặt nơi chốn như at home, hoặc cảm giác như tired.",
       "Khi đọc, khoanh người đứng trước was hoặc were, rồi gạch dưới phần ngay sau đó. Tự hỏi phần ấy trả lời “ở đâu?” hay “thế nào?”. Đọc tiếp mới tìm mốc thời gian, vì ngày tháng đôi khi đã nằm ở đầu trang."
@@ -3236,9 +3236,9 @@ window.STAGE_1 = [
   },
   {
     "id": 28,
-    "title": "Hứa giúp ai đó với will",
+    "title": "Lời hứa và quyết định với will",
     "skill": "Ngữ pháp",
-    "goal": "Đưa ra một lời hứa hoặc quyết định ngay lúc nói bằng will cùng từ chỉ hành động.",
+    "goal": "Dùng will để hứa hoặc quyết định ngay lúc nói.",
     "intro": [
       "Một người bạn quên mang sách. Bạn quyết định giúp ngay khi nghe chuyện và nói I will bring my book. Will đặt việc mang sách vào tương lai. Nếu muốn hẹn cụ thể hơn, thêm tomorrow vào cuối câu.",
       "Giữ nguyên will bring khi đổi I thành she hoặc we. Tập nói chậm I will, sau đó nghe dạng gọn I'll /aɪl/ mà bạn thường gặp trong hội thoại. Ghép I'll bring rồi thêm vật sẽ mang."
@@ -3358,9 +3358,9 @@ window.STAGE_1 = [
   },
   {
     "id": 29,
-    "title": "Hỏi và báo thay đổi với will",
+    "title": "Hỏi về kế hoạch với will và won't",
     "skill": "Nghe",
-    "goal": "Nghe phân biệt will với won't và hỏi lại điều sẽ xảy ra trong một cuộc hẹn.",
+    "goal": "Phân biệt will với won't và hỏi lại thông tin về cuộc hẹn.",
     "intro": [
       "Nhóm của bạn có hẹn ở thư viện. Một bạn gọi để báo sẽ không đến. Won't là dạng gọn của will not. Một tiếng ngắn ấy có thể đổi hẳn kế hoạch, nên hãy nghe đến hết cụm won't come trước khi ghi tên người tham dự.",
       "Khi hỏi lại, đưa will lên đầu. Từ You will join us, bạn có Will you join us? Đáp Yes, I will hoặc No, I won't. Luyện cặp I'll come / I won't come và để ý phần /əʊ/ trong won't."
@@ -3480,9 +3480,9 @@ window.STAGE_1 = [
   },
   {
     "id": 30,
-    "title": "Kể chuyện học tiếng Anh qua bốn mốc",
+    "title": "Luyện Speaking qua bốn mốc thời gian",
     "skill": "IELTS",
-    "goal": "Trả lời câu hỏi Speaking về học tập bằng các câu ngắn và chọn đúng dạng từ theo bốn mốc thời gian.",
+    "goal": "Kể về việc học tiếng Anh ở hiện tại, quá khứ và tương lai.",
     "intro": [
       "Trong phần nói về bản thân, hãy để câu hỏi dẫn đường. Nếu được hỏi How do you practise English?, bắt đầu bằng một thói quen thật như I read English every evening. Thêm một ví dụ ngắn về hôm qua nếu nó giúp người nghe hiểu câu trả lời.",
       "Để luyện riêng bốn mốc, chia một tờ giấy thành bốn ô. Ghi “thường ngày”, “ngay lúc này”, “hôm qua”, “sắp tới”. Lần lượt điền I read, I am reading, I read yesterday, I will read. Ở dạng hiện tại, read đọc /riːd/. Khi kể hôm qua, chữ vẫn vậy nhưng đọc /red/.",

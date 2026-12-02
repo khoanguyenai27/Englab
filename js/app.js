@@ -652,14 +652,25 @@ function startEngLab() {
       const feedback = $("#feedback-" + kind);
       if (feedback) feedback.innerHTML = response(kind);
     } else updatePractice(kind);
+    const transcript = $("#ielts-transcript");
+    if (
+      transcript &&
+      stageOf(s.current) === 6 &&
+      ["gap", "mcq"].includes(kind) &&
+      !transcript.firstElementChild
+    ) {
+      transcript.innerHTML = transcriptDetails(cur());
+    }
   }
   const dictIndex = new Map();
-  lessons.filter((r) => r.id <= 30).forEach((r) => {
-    dictIndex.set(r.model, `assets/speech/${pad(r.id)}-model.mp3`);
-    r.listening.forEach(([en], i) =>
-      dictIndex.set(en, `assets/speech/${pad(r.id)}-${i + 1}.mp3`),
-    );
-  });
+  lessons
+    .filter((r) => r.id <= 30)
+    .forEach((r) => {
+      dictIndex.set(r.model, `assets/speech/${pad(r.id)}-model.mp3`);
+      r.listening.forEach(([en], i) =>
+        dictIndex.set(en, `assets/speech/${pad(r.id)}-${i + 1}.mp3`),
+      );
+    });
   let sound = null,
     speechId = 0,
     speechWatch = null,
@@ -733,7 +744,7 @@ function startEngLab() {
       }
       if (!syn || !window.SpeechSynthesisUtterance) {
         notify(
-          "Thiết bị chưa hỗ trợ đọc văn bản tiếng Anh. Câu mẫu bài học và phòng IPA có âm thanh đi kèm.",
+          "Thiết bị chưa hỗ trợ đọc văn bản tiếng Anh. Bạn vẫn có thể nghe tệp có sẵn ở bài 001–030 và phòng IPA.",
         );
         return;
       }
@@ -937,8 +948,8 @@ function startEngLab() {
     docPage = Math.max(0, Math.min(docPage, pages - 1));
     $("#room-content").innerHTML =
       roomHead(
-        "Document Studio",
-        "Phòng đọc & nghe tài liệu",
+        "Đọc tài liệu",
+        "Đọc và nghe văn bản",
         "Dán một đoạn tiếng Anh, nghe từng câu và lưu những từ bạn muốn ôn.",
       ) +
       `<section class="card"><label for="doc-input"><strong>Tài liệu của bạn</strong></label><textarea id="doc-input" rows="5" lang="en" placeholder="Dán đoạn văn tiếng Anh vào đây…">${esc(docDraft)}</textarea><div class="actions">${btn("analyze", "Phân tích tài liệu", "file", "primary")}${btn("sample-doc", "Dùng đoạn mẫu", "book", "ghost")}</div></section>` +
@@ -1030,7 +1041,7 @@ function startEngLab() {
   function renderReview() {
     $("#room-content").innerHTML =
       roomHead(
-        "Review Studio",
+        "Kết quả học tập",
         "Ôn tập & thi thử",
         "Ôn các thẻ đến hạn, kiểm tra điểm xuất phát hoặc tự đánh giá sau Chặng 1.",
       ) +
@@ -1119,12 +1130,7 @@ function startEngLab() {
     bank = [],
     guidedResult = "",
     wordDetail = "";
-  const stepNames = [
-    "Nghe & chia nhịp",
-    "Quy tắc cốt lõi",
-    "Luyện phản xạ",
-    "Ghi nhớ",
-  ];
+  const stepNames = ["Nghe và chia nhịp", "Cách dùng", "Luyện tập", "Ghi nhớ"];
   let prefs = { theme: "dark", focus: false, steps: {}, days: [] };
   try {
     prefs = {
@@ -1172,10 +1178,10 @@ function startEngLab() {
   }
   function player() {
     return (
-      '<div class="player"><div class="player-top"><span class="eyebrow">NGHE MẪU ANH–ANH</span><span class="fine">Bài ' +
+      '<div class="player"><div class="player-top"><span class="eyebrow">Giọng đọc chuẩn (UK)</span><span class="fine">Bài ' +
       pad(s.current) +
       '</span></div><div class="clip-picks">' +
-      ["Câu mẫu", "Câu nghe 1", "Câu nghe 2"]
+      ["Câu mẫu", "Đoạn nghe 1", "Đoạn nghe 2"]
         .map((t, i) =>
           proButton(
             "clip",
@@ -1262,7 +1268,7 @@ function startEngLab() {
             ]);
     return (
       player() +
-      '<section class="card thought"><p class="eyebrow">NGHE · DỪNG · ĐỌC NHẠI</p><div class="chunks">' +
+      '<section class="card thought"><p class="eyebrow">Luyện nói đuổi (Shadowing)</p><div class="chunks">' +
       groups
         .map(
           ([role, text, why]) =>
@@ -1303,7 +1309,7 @@ function startEngLab() {
   function ruleView() {
     const r = cur();
     return (
-      '<section class="card core-rule"><p class="eyebrow">CÔNG THỨC 30 GIÂY</p><h2>' +
+      '<section class="card core-rule"><p class="eyebrow">Mục tiêu diễn đạt</p><h2>' +
       esc(r.goal) +
       '</h2><div class="formula">' +
       r.parts
@@ -1342,10 +1348,40 @@ function startEngLab() {
       indices.add(Math.floor((i * tokens.length) / n) - 1);
     return { tokens, indices };
   }
+  function transcriptDetails(r) {
+    return `<details><summary>Xem lời thoại và bản dịch</summary>
+      <p class="ielts-passage copy" lang="en">${esc(r.listening[0][0])}</p>
+      <p class="ielts-passage copy">${esc(r.listening[0][1])}</p></details>`;
+  }
+  function ieltsDrillView(r) {
+    const listening = stageOf(r.id) === 6;
+    const source =
+      listening && r.id >= 173
+        ? `<pre class="ielts-map" lang="en">${esc(r.document[0])}</pre>`
+        : `<p class="ielts-passage copy" lang="en">${esc(r.document[0])}</p>`;
+    const actions = listening
+      ? `<div class="actions">${proButton("listen-task", "Nghe đề", "", "primary")}${proButton("stop", "Dừng nghe")}</div>`
+      : "";
+    const graded = s.attempts[r.id]?.gap || s.attempts[r.id]?.mcq;
+    const details = listening
+      ? graded
+        ? transcriptDetails(r)
+        : ""
+      : `<details><summary>Xem bản dịch</summary><p class="ielts-passage copy">${esc(r.document[1])}</p></details>`;
+    return `<section class="card"><h2>${listening ? "Nghe và trả lời" : "Đọc và trả lời"}</h2>
+      ${source}${actions}<div id="ielts-transcript">${details}</div></section>
+      ${practiceCard(listening ? "gap" : "mcq")}
+      ${listening ? `<details class="card"><summary>Xem phương án lựa chọn</summary>${practiceCard("mcq")}</details>` : practiceCard("gap")}`;
+  }
   function drillsView() {
     let html =
       '<div class="drill-tabs">' +
-      ["Ghép cụm", "Điền từ khóa", "Thu & so giọng"]
+      [
+        "Ghép cụm",
+        "Điền từ khóa",
+        "Ghi âm và đối chiếu",
+        ...(s.current >= 151 ? ["Bài luyện IELTS"] : []),
+      ]
         .map((x, i) =>
           proButton(
             "drill",
@@ -1356,6 +1392,7 @@ function startEngLab() {
         )
         .join("") +
       "</div>";
+    if (drill === 3 && s.current >= 151) return html + ieltsDrillView(cur());
     if (drill === 0) {
       html +=
         player() +
@@ -1397,7 +1434,7 @@ function startEngLab() {
       html += player();
       const { tokens, indices } = blanks();
       html +=
-        '<section class="card"><h2>Giữ khung câu · nghe từ còn thiếu</h2><p class="fine">Chú ý âm cuối -s và -ed trước khi điền.</p><form data-pro-form="guided"><div class="guided">' +
+        '<section class="card"><h2>Nghe và điền từ còn thiếu</h2><p class="fine">Chú ý âm cuối -s và -ed trước khi điền.</p><form data-pro-form="guided"><div class="guided">' +
         tokens
           .map((t, i) =>
             indices.has(i)
@@ -1418,7 +1455,7 @@ function startEngLab() {
       clip = 0;
       html +=
         player() +
-        '<section class="card shadow"><p class="eyebrow">SHADOWING STUDIO</p><h2>' +
+        '<section class="card shadow"><p class="eyebrow">Ghi âm luyện nói</p><h2>' +
         esc(cur().model) +
         '</h2><p class="translation">' +
         esc(cur().translation) +
@@ -1454,13 +1491,13 @@ function startEngLab() {
     const card = entries[recap % Math.max(1, entries.length)];
     if (!card)
       return (
-        '<section class="card"><h2>Đã ôn hết thẻ đến hạn</h2><p class="copy">Hẹn bạn ở phiên tiếp theo.</p>' +
+        '<section class="card"><h2>Đã ôn hết thẻ đến hạn</h2>' +
         proButton("home", "Về phiên học hôm nay") +
         "</section>"
       );
     return (
       '<section class="recap"><div class="between"><span class="eyebrow">' +
-      (review ? "ÔN TẬP ĐẾN HẠN" : "FLASHCARD RECAP") +
+      (review ? "Thẻ đến hạn" : "Thẻ từ của bài") +
       '</span><span class="fine">' +
       ((recap % entries.length) + 1) +
       " / " +
@@ -1577,7 +1614,7 @@ function startEngLab() {
     const next = lessons.find((r) => !s.completed.includes(r.id)) || cur(),
       continuing = s.completed.includes(s.current) ? next : cur();
     $("#room-content").innerHTML =
-      '<header class="dashboard-header"><p class="eyebrow">ENGLAB · IELTS & DOCS</p><h1>Phiên học hôm nay</h1><p class="copy">Một câu rõ hơn. Một bước tiến gần hơn.</p></header><div class="dashboard-grid"><section class="card next-lesson"><span class="eyebrow">TIẾP TỤC HỌC · BÀI ' +
+      '<header class="dashboard-header"><h1>Phiên học hôm nay</h1></header><div class="dashboard-grid"><section class="card next-lesson"><span class="eyebrow">TIẾP TỤC HỌC · BÀI ' +
       pad(continuing.id) +
       "</span><h2>" +
       esc(continuing.title) +
@@ -1594,11 +1631,11 @@ function startEngLab() {
       s.completed.length / 2.4 +
       '%"></i></div><p class="fine">' +
       s.completed.length +
-      ' / 240 bài hoàn thành</p></section><section class="card stat-card"><span class="eyebrow">SỔ THẺ CỦA BẠN</span><strong>' +
+      ' / 240 bài hoàn thành</p></section><section class="card stat-card"><span class="eyebrow">Ôn từ vựng</span><strong>' +
       due().length +
       "</strong><h2>Thẻ cần ôn hôm nay</h2>" +
       proButton("review-pro", "Ôn ngay", "", "soft") +
-      '</section><section class="card stat-card"><span class="eyebrow">DUY TRÌ NHỊP HỌC</span><strong>' +
+      '</section><section class="card stat-card"><span class="eyebrow">Lịch học</span><strong>' +
       streak() +
       '<small> ngày</small></strong><h2>Chuỗi ngày liên tiếp</h2><div class="week">' +
       Array.from({ length: 7 }, (_, i) => {
@@ -1615,7 +1652,7 @@ function startEngLab() {
           "</span>"
         );
       }).join("") +
-      '</div></section><section class="card ipa-quick"><span class="eyebrow">PHÁT ÂM MỖI NGÀY</span><h2>44 âm · nền tảng rõ ràng</h2><div class="quick-sounds">' +
+      '</div></section><section class="card ipa-quick"><span class="eyebrow">Phát âm</span><h2>Luyện nhanh 44 âm IPA</h2><div class="quick-sounds">' +
       [0, 1, 3, 28, 42]
         .map((i) =>
           proButton(
@@ -1629,7 +1666,7 @@ function startEngLab() {
       proButton("ipa-room", "Mở bảng IPA") +
       '</section></div><section class="card"><div class="between"><h2>Lộ trình 8 chặng</h2>' +
       proButton("catalog", "Xem bài học") +
-      '</div><p class="copy">Bắt đầu chậm và chắc với 30 bài Chặng 1.</p></section>';
+      '</div><p class="copy">240 bài về phát âm, ngữ pháp, từ vựng và kỹ năng IELTS.</p></section>';
   }
   let ipaGroup = "Nguyên âm đơn";
   function renderIPA() {
@@ -1637,8 +1674,8 @@ function startEngLab() {
       voiceless = new Set(["p", "t", "k", "f", "θ", "s", "ʃ", "h", "tʃ"]);
     $("#room-content").innerHTML =
       roomHead(
-        "Pronunciation Studio",
-        "44 âm · nghe rõ, nói chắc",
+        "Phát âm",
+        "Bảng 44 âm IPA",
         "Chọn âm, đặt môi và lưỡi theo gợi ý, rồi nghe cặp từ đối chiếu.",
       ) +
       '<div class="ipa-tabs">' +
@@ -1695,15 +1732,27 @@ function startEngLab() {
         .join("") +
       "</div></section>";
   }
+  const chapterNames = [
+    "Phát âm và câu cơ bản",
+    "Mở rộng câu và mô tả",
+    "Câu phức và ngữ pháp",
+    "Liên kết ý và viết lại",
+    "Cụm từ theo chủ đề (4.5–5.0)",
+    "Kỹ năng nghe IELTS (5.0–5.5)",
+    "Kỹ năng đọc IELTS (5.5–6.0)",
+    "Ngữ pháp và đọc nâng cao (6.0–6.5+)",
+  ];
   function catalog() {
     modal(
       '<h2>Khóa học 240 bài</h2><div class="catalog">' +
         STAGES.map(
           (group, i) =>
             "<details " +
-            (i === 0 ? "open" : "") +
+            (stageOf(s.current) === i + 1 ? "open" : "") +
             "><summary>Chặng " +
             (i + 1) +
+            " · " +
+            chapterNames[i] +
             " · " +
             pad(i * 30 + 1) +
             "–" +
@@ -1731,6 +1780,10 @@ function startEngLab() {
   }
   function render() {
     document.documentElement.dataset.theme = prefs.theme;
+    $('[data-pro="theme"]').setAttribute(
+      "aria-pressed",
+      String(prefs.theme === "light"),
+    );
     document.body.classList.toggle(
       "focus-mode",
       prefs.focus && room === "course",
@@ -1749,8 +1802,8 @@ function startEngLab() {
     else if (room === "flash")
       $("#room-content").innerHTML =
         roomHead(
-          "Spaced repetition",
-          "Ôn một chút, nhớ lâu hơn",
+          "Ôn từ vựng",
+          "Thẻ cần ôn hôm nay",
           "Space để lật thẻ. Phím 1, 2, 3 để tự đánh giá.",
         ) + flashView(true);
     else renderReview();
@@ -1786,14 +1839,7 @@ function startEngLab() {
         catalog();
         break;
       case "resume":
-        clip = 0;
-        drill = 0;
-        recap = 0;
-        revealed = false;
-        wordDetail = "";
         selectLesson(n);
-        initDrill();
-        mainPane();
         activity();
         break;
       case "step":
@@ -1816,6 +1862,10 @@ function startEngLab() {
         stopSound();
         clip = n;
         mainPane();
+        break;
+      case "listen-task":
+        speak(cur().listening[0][0], 1);
+        activity();
         break;
       case "play":
         playModel();
@@ -1910,7 +1960,7 @@ function startEngLab() {
           '">' +
           (correct
             ? "Đúng rồi. " + esc(cur().model)
-            : "Hãy nghe lại và tìm người làm trước. " + esc(cur().model)) +
+            : "Nghe lại để kiểm tra thứ tự các cụm. " + esc(cur().model)) +
           "</p>";
         break;
       }
@@ -2094,6 +2144,12 @@ function startEngLab() {
     if (!lessonMap.has(id)) return;
     if ($("#modal").open) closeModal();
     s.current = id;
+    clip = 0;
+    drill = id >= 151 ? 3 : 0;
+    recap = 0;
+    revealed = false;
+    wordDetail = "";
+    initDrill();
     tab = 0;
     showVi = false;
     expanded.add(stageOf(id));

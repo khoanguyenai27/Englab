@@ -1,9 +1,9 @@
 window.STAGE_3 = [
   {
     "id": 61,
-    "title": "Who nối người với việc họ làm",
+    "title": "Mệnh đề quan hệ với who · Nói rõ về người",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Giáo viên sống gần đây điều hành câu lạc bộ đọc của chúng tôi.",
+    "goal": "Dùng who để cho biết bạn đang nói đến người nào.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Giáo viên sống gần đây điều hành câu lạc bộ đọc của chúng tôi.” Hãy đọc câu tiếng Anh “The teacher who lives nearby runs our reading club.” và xác định phần thông tin đang được nhấn mạnh. Who lives nearby giúp xác định giáo viên nào; runs mới là việc chính của cả câu.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The teacher who lives nearby”, nối sang “runs”, rồi đọc “our reading club.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The teacher who live nearby runs our reading club.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -119,9 +119,9 @@ window.STAGE_3 = [
   },
   {
     "id": 62,
-    "title": "Which mô tả một đồ vật",
+    "title": "Mệnh đề quan hệ với which · Nói rõ về vật",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cuốn sách tôi đã mượn giải thích kinh tế học cơ bản.",
+    "goal": "Dùng which để xác định đồ vật và tránh lặp lại it.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cuốn sách tôi đã mượn giải thích kinh tế học cơ bản.” Hãy đọc câu tiếng Anh “The book which I borrowed explains basic economics.” và xác định phần thông tin đang được nhấn mạnh. Which I borrowed chỉ cuốn sách cụ thể; bỏ cuốn sách khỏi ý nhỏ để tránh lặp it.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The book which I borrowed”, nối sang “explains”, rồi đọc “basic economics.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The book which I borrowed it explains basic economics.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -237,9 +237,9 @@ window.STAGE_3 = [
   },
   {
     "id": 63,
-    "title": "That thay cho người hoặc vật cần xác định",
+    "title": "Mệnh đề quan hệ với that",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Khóa học bắt đầu ngày mai có phần luyện nói.",
+    "goal": "Dùng that để xác định một người hoặc một vật trong câu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Khóa học bắt đầu ngày mai có phần luyện nói.” Hãy đọc câu tiếng Anh “The course that starts tomorrow includes speaking practice.” và xác định phần thông tin đang được nhấn mạnh. That starts tomorrow giúp chọn đúng khóa học; starts đi với một course.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The course that starts tomorrow”, nối sang “includes”, rồi đọc “speaking practice.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The course that start tomorrow includes speaking practice.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -355,9 +355,9 @@ window.STAGE_3 = [
   },
   {
     "id": 64,
-    "title": "Where gắn thông tin với địa điểm",
+    "title": "Mệnh đề quan hệ với where",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thư viện nơi tôi học đóng cửa lúc sáu giờ.",
+    "goal": "Dùng where để gắn một hoạt động với địa điểm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thư viện nơi tôi học đóng cửa lúc sáu giờ.” Hãy đọc câu tiếng Anh “The library where I study closes at six.” và xác định phần thông tin đang được nhấn mạnh. Where thay cho ý ở nơi đó; tránh chèn thêm there sau study.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The library where I study”, nối sang “closes”, rồi đọc “at six.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The library where I study there closes at six.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -473,9 +473,9 @@ window.STAGE_3 = [
   },
   {
     "id": 65,
-    "title": "Whose cho biết đồ vật thuộc về ai",
+    "title": "Mệnh đề quan hệ với whose",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Học viên có túi bị mất cần được giúp đỡ.",
+    "goal": "Dùng whose để diễn đạt quan hệ sở hữu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Học viên có túi bị mất cần được giúp đỡ.” Hãy đọc câu tiếng Anh “The student whose bag is missing needs some help.” và xác định phần thông tin đang được nhấn mạnh. Whose đứng ngay trước bag để nối học viên với chiếc túi của người ấy.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The student whose bag is missing”, nối sang “needs”, rồi đọc “some help.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The student who bag is missing needs some help.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -591,9 +591,9 @@ window.STAGE_3 = [
   },
   {
     "id": 66,
-    "title": "Không lặp người sau who",
+    "title": "Who làm chủ ngữ trong mệnh đề quan hệ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Y tá đã giúp bố tôi làm việc tại bệnh viện này.",
+    "goal": "Xác định khi nào who đã đảm nhiệm vai trò chủ ngữ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Y tá đã giúp bố tôi làm việc tại bệnh viện này.” Hãy đọc câu tiếng Anh “The nurse who helped my father works at this hospital.” và xác định phần thông tin đang được nhấn mạnh. Who đã thay cho người làm helped; tránh thêm she ngay sau who.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The nurse who helped my father”, nối sang “works”, rồi đọc “at this hospital.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The nurse who she helped my father works at this hospital.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -709,9 +709,9 @@ window.STAGE_3 = [
   },
   {
     "id": 67,
-    "title": "Bỏ that khi người ấy nhận hành động",
+    "title": "Lược bỏ đại từ quan hệ làm tân ngữ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Những chiếc vé tôi đặt hôm qua nằm trong email.",
+    "goal": "Lược that khi danh từ được nhắc đến nhận hành động trong mệnh đề phụ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Những chiếc vé tôi đặt hôm qua nằm trong email.” Hãy đọc câu tiếng Anh “The tickets I booked yesterday are in my email.” và xác định phần thông tin đang được nhấn mạnh. Trong I booked the tickets, tickets nhận việc đặt nên có thể bỏ that trước I.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The tickets I booked yesterday”, nối sang “are”, rồi đọc “in my email.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The tickets I booked them yesterday are in my email.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -827,9 +827,9 @@ window.STAGE_3 = [
   },
   {
     "id": 68,
-    "title": "Dấu phẩy cho thông tin thêm về người",
+    "title": "Thông tin bổ sung về người với who",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Mai, người nói tiếng Anh giỏi, giúp các vị khách mới.",
+    "goal": "Dùng cặp dấu phẩy để thêm thông tin về một người đã xác định.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Mai, người nói tiếng Anh giỏi, giúp các vị khách mới.” Hãy đọc câu tiếng Anh “Mai, who speaks English well, helps new visitors.” và xác định phần thông tin đang được nhấn mạnh. Tên Mai đã xác định người; thông tin thêm đặt giữa hai dấu phẩy và dùng who.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Mai, who speaks English well,”, nối sang “helps”, rồi đọc “new visitors.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Mai, that speaks English well, helps new visitors.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -945,9 +945,9 @@ window.STAGE_3 = [
   },
   {
     "id": 69,
-    "title": "Which bổ sung thông tin về vật",
+    "title": "Thông tin bổ sung về vật với which",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bảo tàng của chúng tôi, mở cửa năm ngoái, thu hút nhiều học viên.",
+    "goal": "Dùng which giữa hai dấu phẩy để bổ sung thông tin về một vật.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bảo tàng của chúng tôi, mở cửa năm ngoái, thu hút nhiều học viên.” Hãy đọc câu tiếng Anh “Our museum, which opened last year, attracts many students.” và xác định phần thông tin đang được nhấn mạnh. Thông tin thêm về bảo tàng đặt trong hai dấu phẩy; dùng which trong dạng câu này.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Our museum, which opened last year,”, nối sang “attracts”, rồi đọc “many students.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Our museum, that opened last year, attracts many students.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1063,9 +1063,9 @@ window.STAGE_3 = [
   },
   {
     "id": 70,
-    "title": "Đọc câu dài bằng cách tìm việc chính",
+    "title": "Tìm động từ chính trong câu dài",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Hướng dẫn viên đón chúng tôi ở nhà ga mang một tập hồ sơ xanh.",
+    "goal": "Tạm tách mệnh đề quan hệ để tìm khung câu chính.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Hướng dẫn viên đón chúng tôi ở nhà ga mang một tập hồ sơ xanh.” Hãy đọc câu tiếng Anh “The guide who met us at the station carries a blue folder.” và xác định phần thông tin đang được nhấn mạnh. Tạm che who met us at the station; khung còn lại là The guide carries a blue folder.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The guide who met us at the station”, nối sang “carries”, rồi đọc “a blue folder.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The guide who met us at the station carry a blue folder.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1181,9 +1181,9 @@ window.STAGE_3 = [
   },
   {
     "id": 71,
-    "title": "Rút gọn phần người đang làm việc",
+    "title": "Rút gọn mệnh đề quan hệ với -ing",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các học viên đang chờ bên ngoài có thể vào lớp ngay.",
+    "goal": "Dùng cụm -ing để mô tả người đang thực hiện hành động.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các học viên đang chờ bên ngoài có thể vào lớp ngay.” Hãy đọc câu tiếng Anh “Students waiting outside can enter the classroom now.” và xác định phần thông tin đang được nhấn mạnh. Students who are waiting đổi thành students waiting; chỉ bỏ who are khi phần còn lại mô tả cùng những người ấy.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Students waiting outside”, nối sang “can enter”, rồi đọc “the classroom now.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Students waited outside can enter the classroom now.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1299,9 +1299,9 @@ window.STAGE_3 = [
   },
   {
     "id": 72,
-    "title": "Rút gọn phần đồ vật được làm",
+    "title": "Rút gọn mệnh đề quan hệ bị động",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các mẫu đơn được gửi hôm qua cần chữ ký của bạn.",
+    "goal": "Dùng phân từ quá khứ để mô tả vật nhận hành động.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các mẫu đơn được gửi hôm qua cần chữ ký của bạn.” Hãy đọc câu tiếng Anh “The forms sent yesterday need your signature.” và xác định phần thông tin đang được nhấn mạnh. Forms which were sent đổi thành forms sent; sent cho thấy các mẫu đơn nhận hành động gửi.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The forms sent yesterday”, nối sang “need”, rồi đọc “your signature.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The forms sending yesterday need your signature.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1417,9 +1417,9 @@ window.STAGE_3 = [
   },
   {
     "id": 73,
-    "title": "Bị động hiện tại cho một quy trình",
+    "title": "Bị động ở hiện tại đơn",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các phòng được dọn mỗi sáng.",
+    "goal": "Mô tả một công việc lặp lại bằng am, is hoặc are và phân từ quá khứ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các phòng được dọn mỗi sáng.” Hãy đọc câu tiếng Anh “The rooms are cleaned every morning.” và xác định phần thông tin đang được nhấn mạnh. Đưa thứ được dọn lên trước; rooms có nhiều nên dùng are cleaned.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The rooms”, nối sang “are cleaned”, rồi đọc “every morning.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The rooms is cleaned every morning.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1535,9 +1535,9 @@ window.STAGE_3 = [
   },
   {
     "id": 74,
-    "title": "Bị động quá khứ cho việc đã xong",
+    "title": "Bị động ở quá khứ đơn",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cây cầu được xây vào năm 1998.",
+    "goal": "Dùng was hoặc were để thuật lại việc đã xảy ra.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cây cầu được xây vào năm 1998.” Hãy đọc câu tiếng Anh “The bridge was built in 1998.” và xác định phần thông tin đang được nhấn mạnh. Bridge nhận việc xây; thời điểm 1998 đã qua nên dùng was built.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The bridge”, nối sang “was built”, rồi đọc “in 1998.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The bridge was build in 1998.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1653,9 +1653,9 @@ window.STAGE_3 = [
   },
   {
     "id": 75,
-    "title": "Bị động khi việc đang diễn ra",
+    "title": "Bị động ở hiện tại tiếp diễn",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Con đường đang được sửa gần nhà ga.",
+    "goal": "Dùng be being để mô tả công việc đang được thực hiện.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Con đường đang được sửa gần nhà ga.” Hãy đọc câu tiếng Anh “The road is being repaired near the station.” và xác định phần thông tin đang được nhấn mạnh. Is being repaired vừa giữ ý đang diễn ra vừa cho biết con đường nhận việc sửa.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The road”, nối sang “is being repaired”, rồi đọc “near the station.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The road is repairing near the station.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1771,9 +1771,9 @@ window.STAGE_3 = [
   },
   {
     "id": 76,
-    "title": "Bị động khi việc vừa hoàn tất",
+    "title": "Bị động ở hiện tại hoàn thành",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các kết quả đã được công bố trên website trường.",
+    "goal": "Dùng have hoặc has been để nói về kết quả đã có.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các kết quả đã được công bố trên website trường.” Hãy đọc câu tiếng Anh “The results have been published on the college website.” và xác định phần thông tin đang được nhấn mạnh. Have been published nối kết quả hiện có với việc công bố đã xong; results có nhiều nên dùng have.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The results”, nối sang “have been published”, rồi đọc “on the college website.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The results has been published on the college website.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1889,9 +1889,9 @@ window.STAGE_3 = [
   },
   {
     "id": 77,
-    "title": "Bị động cho kế hoạch tương lai",
+    "title": "Bị động với will",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thư viện mới sẽ được mở cửa vào tháng sau.",
+    "goal": "Dùng will be và phân từ quá khứ để nêu việc sẽ được thực hiện.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thư viện mới sẽ được mở cửa vào tháng sau.” Hãy đọc câu tiếng Anh “The new library will be opened next month.” và xác định phần thông tin đang được nhấn mạnh. Sau will cần be rồi opened để cho thấy thư viện nhận hành động mở.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The new library”, nối sang “will be opened”, rồi đọc “next month.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The new library will opened next month.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2007,9 +2007,9 @@ window.STAGE_3 = [
   },
   {
     "id": 78,
-    "title": "Bị động với can và must",
+    "title": "Bị động sau động từ khuyết thiếu",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Tất cả câu trả lời phải được viết bằng mực đen.",
+    "goal": "Dùng can be hoặc must be để nêu khả năng hay yêu cầu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Tất cả câu trả lời phải được viết bằng mực đen.” Hãy đọc câu tiếng Anh “All answers must be written in black ink.” và xác định phần thông tin đang được nhấn mạnh. Must giữ nghĩa bắt buộc; be written cho thấy answers là thứ được viết.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “All answers”, nối sang “must be written”, rồi đọc “in black ink.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “All answers must written in black ink.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2125,9 +2125,9 @@ window.STAGE_3 = [
   },
   {
     "id": 79,
-    "title": "Khi nào cần nói người thực hiện",
+    "title": "Nêu người thực hiện trong câu bị động",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bức chân dung được vẽ bởi một họa sĩ địa phương.",
+    "goal": "Dùng by khi cần cho người đọc biết ai thực hiện hành động.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bức chân dung được vẽ bởi một họa sĩ địa phương.” Hãy đọc câu tiếng Anh “The portrait was painted by a local artist.” và xác định phần thông tin đang được nhấn mạnh. By giới thiệu người thực hiện khi danh tính người ấy đáng nói; phần chính vẫn là was painted.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The portrait”, nối sang “was painted”, rồi đọc “by a local artist.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The portrait was painted from a local artist.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2243,9 +2243,9 @@ window.STAGE_3 = [
   },
   {
     "id": 80,
-    "title": "Đọc quy trình với các câu bị động",
+    "title": "Đọc quy trình có câu bị động",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các chai được rửa trước khi được đổ đầy.",
+    "goal": "Theo dõi thứ tự các công đoạn từ đối tượng được xử lý.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các chai được rửa trước khi được đổ đầy.” Hãy đọc câu tiếng Anh “The bottles are washed before they are filled.” và xác định phần thông tin đang được nhấn mạnh. Quy trình chú trọng thứ được xử lý; are washed và are filled đều giữ bottles làm đối tượng nhận việc.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The bottles”, nối sang “are washed”, rồi đọc “before they are filled.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The bottles are wash before they are filled.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2361,9 +2361,9 @@ window.STAGE_3 = [
   },
   {
     "id": 81,
-    "title": "Điều kiện có thể xảy ra trong tương lai",
+    "title": "Câu điều kiện loại 1",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nếu trời mưa, chúng tôi sẽ chuyển buổi học vào trong nhà.",
+    "goal": "Nêu điều có thể xảy ra và kết quả dự kiến trong tương lai.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nếu trời mưa, chúng tôi sẽ chuyển buổi học vào trong nhà.” Hãy đọc câu tiếng Anh “If it rains, we will move the lesson indoors.” và xác định phần thông tin đang được nhấn mạnh. Sau if dùng rains ở hiện tại; phần kết quả dùng will move cho điều sẽ làm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “If it rains, we”, nối sang “will move”, rồi đọc “the lesson indoors.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “If it will rain, we will move the lesson indoors.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2484,9 +2484,9 @@ window.STAGE_3 = [
   },
   {
     "id": 82,
-    "title": "Đảo vị trí hai ý của câu điều kiện",
+    "title": "Đổi thứ tự hai vế điều kiện",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chúng ta sẽ lỡ xe buýt nếu rời đi muộn.",
+    "goal": "Đặt vế kết quả trước và vẫn giữ dạng hiện tại sau if.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chúng ta sẽ lỡ xe buýt nếu rời đi muộn.” Hãy đọc câu tiếng Anh “We will miss the bus if we leave late.” và xác định phần thông tin đang được nhấn mạnh. Có thể nói kết quả trước; if we leave late vẫn dùng leave ở hiện tại.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “We”, nối sang “will miss”, rồi đọc “the bus if we leave late.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “We will miss the bus if we will leave late.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2602,9 +2602,9 @@ window.STAGE_3 = [
   },
   {
     "id": 83,
-    "title": "Unless mang nghĩa trừ khi",
+    "title": "Điều kiện ngoại lệ với unless",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bạn sẽ mất chỗ trừ khi xác nhận hôm nay.",
+    "goal": "Dùng unless để diễn đạt trường hợp ngoại lệ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bạn sẽ mất chỗ trừ khi xác nhận hôm nay.” Hãy đọc câu tiếng Anh “You will lose your place unless you confirm today.” và xác định phần thông tin đang được nhấn mạnh. Unless you confirm tương đương if you do not confirm; tránh thêm not khiến nghĩa đổi hướng.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “You”, nối sang “will lose”, rồi đọc “your place unless you confirm today.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “You will lose your place unless you do not confirm today.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2720,9 +2720,9 @@ window.STAGE_3 = [
   },
   {
     "id": 84,
-    "title": "Điều kiện giả định về hiện tại",
+    "title": "Câu điều kiện loại 2",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nếu có thêm thời gian, tôi sẽ tham gia câu lạc bộ đọc.",
+    "goal": "Dùng dạng quá khứ và would để nói về tình huống giả định.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nếu có thêm thời gian, tôi sẽ tham gia câu lạc bộ đọc.” Hãy đọc câu tiếng Anh “If I had more time, I would join the reading club.” và xác định phần thông tin đang được nhấn mạnh. Had cho thấy đang tưởng tượng một hoàn cảnh khác hiện tại; kết quả dùng would join.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “If I had more time, I”, nối sang “would join”, rồi đọc “the reading club.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “If I have more time, I would join the reading club.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2843,9 +2843,9 @@ window.STAGE_3 = [
   },
   {
     "id": 85,
-    "title": "Lời khuyên với if I were you",
+    "title": "Lời khuyên với If I were you",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nếu là bạn, tôi sẽ kiểm tra giờ tàu.",
+    "goal": "Đặt mình vào vị trí người nghe để đưa ra lời khuyên.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nếu là bạn, tôi sẽ kiểm tra giờ tàu.” Hãy đọc câu tiếng Anh “If I were you, I would check the train times.” và xác định phần thông tin đang được nhấn mạnh. If I were you là cách đặt mình vào vị trí người nghe; would check đưa lời khuyên nhẹ.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “If I were you, I”, nối sang “would check”, rồi đọc “the train times.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “If I am you, I would check the train times.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2966,9 +2966,9 @@ window.STAGE_3 = [
   },
   {
     "id": 86,
-    "title": "Phân biệt khả năng thật và giả định",
+    "title": "Điều kiện có thật và giả định",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nếu phí thấp hơn, nhiều học viên hơn sẽ tham gia khóa học.",
+    "goal": "Chọn will hay would theo khả năng xảy ra của điều kiện.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nếu phí thấp hơn, nhiều học viên hơn sẽ tham gia khóa học.” Hãy đọc câu tiếng Anh “If the fee were lower, more students would attend the course.” và xác định phần thông tin đang được nhấn mạnh. Were lower mô tả mức phí tưởng tượng khác hiện tại; would attend là kết quả giả định.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “If the fee were lower, more students”, nối sang “would attend”, rồi đọc “the course.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “If the fee were lower, more students will attend the course.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3089,9 +3089,9 @@ window.STAGE_3 = [
   },
   {
     "id": 87,
-    "title": "Sau enjoy dùng dạng ing",
+    "title": "Dạng -ing sau enjoy",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các bạn cùng lớp tôi thích đọc truyện ngắn cùng nhau.",
+    "goal": "Dùng enjoy với một hoạt động ở dạng -ing.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các bạn cùng lớp tôi thích đọc truyện ngắn cùng nhau.” Hãy đọc câu tiếng Anh “My classmates enjoy reading short stories together.” và xác định phần thông tin đang được nhấn mạnh. Enjoy đứng trước một hoạt động ở dạng ing; dùng enjoy reading thành một cụm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “My classmates”, nối sang “enjoy reading”, rồi đọc “short stories together.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “My classmates enjoy to read short stories together.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3207,9 +3207,9 @@ window.STAGE_3 = [
   },
   {
     "id": 88,
-    "title": "Sau decide dùng to và động từ",
+    "title": "Động từ nguyên mẫu sau decide",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Lan đã quyết định học một khóa buổi tối.",
+    "goal": "Dùng decide to để nêu hành động đã chọn.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Lan đã quyết định học một khóa buổi tối.” Hãy đọc câu tiếng Anh “Lan decided to take an evening course.” và xác định phần thông tin đang được nhấn mạnh. Decided nêu quyết định trong quá khứ; to take nêu việc được quyết định làm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Lan”, nối sang “decided to take”, rồi đọc “an evening course.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Lan decided taking an evening course.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3325,9 +3325,9 @@ window.STAGE_3 = [
   },
   {
     "id": 89,
-    "title": "Sau giới từ dùng ing",
+    "title": "Dạng -ing sau giới từ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chúng tôi quan tâm đến việc tìm hiểu lịch sử địa phương.",
+    "goal": "Dùng interested in và dạng -ing để nói về mối quan tâm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chúng tôi quan tâm đến việc tìm hiểu lịch sử địa phương.” Hãy đọc câu tiếng Anh “We are interested in learning about local history.” và xác định phần thông tin đang được nhấn mạnh. Sau in, hoạt động learn đổi thành learning; học cả cụm interested in learning.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “We”, nối sang “are interested”, rồi đọc “in learning about local history.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “We are interested in learn about local history.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3443,9 +3443,9 @@ window.STAGE_3 = [
   },
   {
     "id": 90,
-    "title": "Nói mục đích bằng to",
+    "title": "Diễn đạt mục đích với to",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cô ấy đến thư viện để chuẩn bị cho bài kiểm tra.",
+    "goal": "Dùng to và động từ nguyên dạng để giải thích mục đích.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cô ấy đến thư viện để chuẩn bị cho bài kiểm tra.” Hãy đọc câu tiếng Anh “She visits the library to prepare for her test.” và xác định phần thông tin đang được nhấn mạnh. To prepare trả lời câu hỏi đến để làm gì; giữ visits là việc chính của câu.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “She”, nối sang “visits”, rồi đọc “the library to prepare for her test.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “She visits the library for prepare for her test.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."

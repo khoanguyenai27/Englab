@@ -1,9 +1,9 @@
 window.STAGE_4 = [
   {
     "id": 91,
-    "title": "However mở một ý tương phản",
+    "title": "Tương phản giữa hai câu với however",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Khóa học hữu ích. Tuy nhiên, phí khá cao.",
+    "goal": "Nối hai nhận xét trái chiều bằng however và dấu câu phù hợp.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Khóa học hữu ích. Tuy nhiên, phí khá cao.” Hãy đọc câu tiếng Anh “The course is useful. However, the fee is quite high.” và xác định phần thông tin đang được nhấn mạnh. However nối sang nhận xét trái chiều; tách hai câu bằng dấu chấm rồi đặt dấu phẩy sau However.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The course is useful. However, the fee”, nối sang “is”, rồi đọc “quite high.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The course is useful, however the fee is quite high.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -129,9 +129,9 @@ window.STAGE_4 = [
   },
   {
     "id": 92,
-    "title": "But nối hai ý trong một câu",
+    "title": "Nối hai ý trái chiều với but",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Căn hộ nhỏ nhưng thoải mái.",
+    "goal": "Dùng but để đặt hai đặc điểm tương phản trong cùng một câu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Căn hộ nhỏ nhưng thoải mái.” Hãy đọc câu tiếng Anh “The flat is small but comfortable.” và xác định phần thông tin đang được nhấn mạnh. But đặt giữa hai đặc điểm trái chiều; small và comfortable cùng tả the flat.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The flat”, nối sang “is”, rồi đọc “small but comfortable.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The flat is small but however comfortable.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -247,9 +247,9 @@ window.STAGE_4 = [
   },
   {
     "id": 93,
-    "title": "Although mở ý nhượng bộ",
+    "title": "Nhượng bộ với although",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Dù phòng nhỏ, nó có đủ ánh sáng.",
+    "goal": "Đặt một trở ngại trước điều vẫn đúng dù có trở ngại đó.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Dù phòng nhỏ, nó có đủ ánh sáng.” Hãy đọc câu tiếng Anh “Although the room is small, it has enough light.” và xác định phần thông tin đang được nhấn mạnh. Although báo trước một điểm hạn chế; phần sau nêu điều vẫn đúng, tránh thêm but.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Although the room is small, it”, nối sang “has”, rồi đọc “enough light.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Although the room is small, but it has enough light.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -370,9 +370,9 @@ window.STAGE_4 = [
   },
   {
     "id": 94,
-    "title": "Despite đi với tên việc hoặc vật",
+    "title": "Nhượng bộ với despite",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Dù trời mưa, các vị khách vẫn thích chuyến tham quan.",
+    "goal": "Dùng despite trước cụm danh từ hoặc hoạt động dạng -ing.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Dù trời mưa, các vị khách vẫn thích chuyến tham quan.” Hãy đọc câu tiếng Anh “Despite the rain, the visitors enjoyed the tour.” và xác định phần thông tin đang được nhấn mạnh. Sau despite dùng the rain hoặc hoạt động dạng ing; tránh đặt ngay một câu đầy đủ sau despite.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Despite the rain, the visitors”, nối sang “enjoyed”, rồi đọc “the tour.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Despite it rained, the visitors enjoyed the tour.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -493,9 +493,9 @@ window.STAGE_4 = [
   },
   {
     "id": 95,
-    "title": "In spite of giữ đủ ba từ",
+    "title": "Nhượng bộ với in spite of",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Dù có tiếng ồn, Mai vẫn hoàn thành báo cáo.",
+    "goal": "Giữ đầy đủ in spite of trước thông tin nhượng bộ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Dù có tiếng ồn, Mai vẫn hoàn thành báo cáo.” Hãy đọc câu tiếng Anh “In spite of the noise, Mai finished her report.” và xác định phần thông tin đang được nhấn mạnh. In spite of đi cùng tên sự việc; giữ đủ of trước the noise.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “In spite of the noise, Mai”, nối sang “finished”, rồi đọc “her report.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “In spite the noise, Mai finished her report.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -616,9 +616,9 @@ window.STAGE_4 = [
   },
   {
     "id": 96,
-    "title": "Whereas so hai nhóm trực tiếp",
+    "title": "Đối chiếu hai nhóm với whereas",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cư dân thành phố lái xe hằng ngày, trong khi dân làng thường đi bộ đến cửa hàng gần đó.",
+    "goal": "Đặt hai thói quen hoặc đặc điểm khác nhau cạnh nhau.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cư dân thành phố lái xe hằng ngày, trong khi dân làng thường đi bộ đến cửa hàng gần đó.” Hãy đọc câu tiếng Anh “City residents drive daily, whereas villagers often walk to nearby shops.” và xác định phần thông tin đang được nhấn mạnh. Whereas đặt hai nhóm với hai thói quen khác nhau cạnh nhau; sau nó cần đủ người và việc.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “City residents drive daily, whereas villagers”, nối sang “often walk”, rồi đọc “to nearby shops.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “City residents drive daily, whereas walking to nearby shops.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -739,9 +739,9 @@ window.STAGE_4 = [
   },
   {
     "id": 97,
-    "title": "While diễn đạt sự đối lập",
+    "title": "Dùng while để đối chiếu",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhóm A thích xe buýt, trong khi nhóm B chọn tàu.",
+    "goal": "Nhận ra khi nào while diễn đạt tương phản giữa hai nhóm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhóm A thích xe buýt, trong khi nhóm B chọn tàu.” Hãy đọc câu tiếng Anh “Group A prefers buses, while Group B chooses trains.” và xác định phần thông tin đang được nhấn mạnh. Trong so sánh hai nhóm, while có thể mang nghĩa trong khi đó; đọc cả hai ý để nhận ra nghĩa.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Group A prefers buses, while Group B”, nối sang “chooses”, rồi đọc “trains.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Group A prefers buses, while Group B choosing trains.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -862,9 +862,9 @@ window.STAGE_4 = [
   },
   {
     "id": 98,
-    "title": "In contrast chuyển sang nhóm khác",
+    "title": "Chuyển sang ý đối lập với in contrast",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thị trấn có ít công viên. Ngược lại, thành phố cung cấp nhiều không gian xanh.",
+    "goal": "Dùng in contrast để mở câu so sánh với ý trước.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thị trấn có ít công viên. Ngược lại, thành phố cung cấp nhiều không gian xanh.” Hãy đọc câu tiếng Anh “The town has few parks. In contrast, the city offers many green spaces.” và xác định phần thông tin đang được nhấn mạnh. In contrast ở đầu câu mới giúp đổi điểm nhìn sang nhóm có đặc điểm đối lập.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The town has few parks. In contrast, the city”, nối sang “offers”, rồi đọc “many green spaces.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The town has few parks. In contrast the city offer many green spaces.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -990,9 +990,9 @@ window.STAGE_4 = [
   },
   {
     "id": 99,
-    "title": "Because nêu lý do bằng cả một ý",
+    "title": "Nêu nguyên nhân bằng mệnh đề với because",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhiều người học trực tuyến vì họ đi làm ban ngày.",
+    "goal": "Dùng because trước một ý có đủ chủ ngữ và động từ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhiều người học trực tuyến vì họ đi làm ban ngày.” Hãy đọc câu tiếng Anh “Many learners study online because they work during the day.” và xác định phần thông tin đang được nhấn mạnh. Sau because cần người hoặc vật cùng việc xảy ra; they work giải thích lựa chọn học trực tuyến.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Many learners”, nối sang “study”, rồi đọc “online because they work during the day.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Many learners study online because their daytime jobs are.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1108,9 +1108,9 @@ window.STAGE_4 = [
   },
   {
     "id": 100,
-    "title": "Because of nêu lý do bằng cụm từ",
+    "title": "Nêu nguyên nhân bằng cụm từ với because of",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Trận đấu bị hủy vì mưa lớn.",
+    "goal": "Dùng because of để gắn kết quả với một nguyên nhân dạng cụm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Trận đấu bị hủy vì mưa lớn.” Hãy đọc câu tiếng Anh “The match was cancelled because of heavy rain.” và xác định phần thông tin đang được nhấn mạnh. Because of nhận một cụm như heavy rain; because nhận một câu như it rained heavily.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The match”, nối sang “was cancelled”, rồi đọc “because of heavy rain.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The match was cancelled because of it rained heavily.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1226,9 +1226,9 @@ window.STAGE_4 = [
   },
   {
     "id": 101,
-    "title": "Therefore nêu kết quả hợp lý",
+    "title": "Dẫn đến kết luận với therefore",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Đường bị đóng. Vì vậy, người lái xe phải dùng tuyến khác.",
+    "goal": "Nối một sự kiện với hệ quả hợp lý trong câu tiếp theo.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Đường bị đóng. Vì vậy, người lái xe phải dùng tuyến khác.” Hãy đọc câu tiếng Anh “The road is closed. Therefore, drivers must use another route.” và xác định phần thông tin đang được nhấn mạnh. Therefore dẫn tới kết quả từ thông tin trước; dùng dấu chấm để tách hai câu trong mẫu này.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The road is closed. Therefore, drivers”, nối sang “must use”, rồi đọc “another route.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The road is closed. Therefore, drivers must to use another route.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1354,9 +1354,9 @@ window.STAGE_4 = [
   },
   {
     "id": 102,
-    "title": "As a result cho thấy hệ quả",
+    "title": "Nêu hệ quả với as a result",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhu cầu tăng. Kết quả là công ty thuê thêm nhân viên.",
+    "goal": "Giới thiệu điều xảy ra do nguyên nhân đã nêu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhu cầu tăng. Kết quả là công ty thuê thêm nhân viên.” Hãy đọc câu tiếng Anh “Demand increased. As a result, the company hired more staff.” và xác định phần thông tin đang được nhấn mạnh. As a result giới thiệu việc xảy ra sau do nguyên nhân trước đó; hired đặt câu chuyện trong quá khứ.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Demand increased. As a result, the company”, nối sang “hired”, rồi đọc “more staff.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Demand increased. As a result, the company hire more staff.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1482,9 +1482,9 @@ window.STAGE_4 = [
   },
   {
     "id": 103,
-    "title": "So nối kết quả trong câu ngắn",
+    "title": "Nối nguyên nhân và kết quả với so",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Xe buýt trễ nên chúng tôi bỏ lỡ bài nói đầu tiên.",
+    "goal": "Dùng so giữa nguyên nhân và kết quả trong một câu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Xe buýt trễ nên chúng tôi bỏ lỡ bài nói đầu tiên.” Hãy đọc câu tiếng Anh “The bus was late, so we missed the first talk.” và xác định phần thông tin đang được nhấn mạnh. So nối trực tiếp nguyên nhân với kết quả; câu này kể chuyện đã xảy ra nên dùng missed.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The bus was late, so we”, nối sang “missed”, rồi đọc “the first talk.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The bus was late, so we miss the first talk.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1605,9 +1605,9 @@ window.STAGE_4 = [
   },
   {
     "id": 104,
-    "title": "Lead to đi với kết quả là một sự việc",
+    "title": "Diễn đạt tác động với lead to",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Giao thông tốt hơn có thể dẫn đến chi phí đi lại thấp hơn.",
+    "goal": "Dùng lead to trước một kết quả dưới dạng cụm từ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Giao thông tốt hơn có thể dẫn đến chi phí đi lại thấp hơn.” Hãy đọc câu tiếng Anh “Better transport can lead to lower travel costs.” và xác định phần thông tin đang được nhấn mạnh. Trong lead to, to là phần của cụm dẫn đến; sau đó có thể đặt lower travel costs.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Better transport”, nối sang “can lead”, rồi đọc “to lower travel costs.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Better transport can lead lower travel costs.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1723,9 +1723,9 @@ window.STAGE_4 = [
   },
   {
     "id": 105,
-    "title": "Result in nói điều được tạo ra",
+    "title": "Phân biệt result in và result from",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Giao thông đông đúc dẫn đến các hành trình dài hơn.",
+    "goal": "Chọn đúng hướng liên hệ giữa nguyên nhân và hệ quả.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Giao thông đông đúc dẫn đến các hành trình dài hơn.” Hãy đọc câu tiếng Anh “Heavy traffic results in longer journeys.” và xác định phần thông tin đang được nhấn mạnh. Result in nêu kết quả; result from nêu nguyên nhân, nên cần chọn đúng hướng ý.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Heavy traffic”, nối sang “results”, rồi đọc “in longer journeys.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Heavy traffic results from longer journeys.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1841,9 +1841,9 @@ window.STAGE_4 = [
   },
   {
     "id": 106,
-    "title": "Thêm ý cùng hướng bằng moreover",
+    "title": "Bổ sung luận điểm với moreover",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Trung tâm có giá phải chăng. Hơn nữa, nó cung cấp các buổi học miễn phí.",
+    "goal": "Thêm một luận điểm cùng hướng để củng cố nhận xét.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Trung tâm có giá phải chăng. Hơn nữa, nó cung cấp các buổi học miễn phí.” Hãy đọc câu tiếng Anh “The centre is affordable. Moreover, it offers free lessons.” và xác định phần thông tin đang được nhấn mạnh. Moreover thêm một lợi điểm cùng hướng; offers vẫn cần s vì người thực hiện là it.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The centre is affordable. Moreover, it”, nối sang “offers”, rồi đọc “free lessons.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The centre is affordable. Moreover, it offer free lessons.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1969,9 +1969,9 @@ window.STAGE_4 = [
   },
   {
     "id": 107,
-    "title": "In addition để bổ sung thông tin",
+    "title": "Bổ sung thông tin với in addition",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thư viện cho mượn sách. Ngoài ra, nó cung cấp quyền truy cập internet.",
+    "goal": "Mở câu mới bằng in addition và phân biệt với in addition to.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thư viện cho mượn sách. Ngoài ra, nó cung cấp quyền truy cập internet.” Hãy đọc câu tiếng Anh “The library lends books. In addition, it provides internet access.” và xác định phần thông tin đang được nhấn mạnh. In addition mở một câu bổ sung; khi muốn nối với tên một việc dùng in addition to.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The library lends books. In addition, it”, nối sang “provides”, rồi đọc “internet access.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The library lends books. In addition to, it provides internet access.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2097,9 +2097,9 @@ window.STAGE_4 = [
   },
   {
     "id": 108,
-    "title": "Also đặt gần việc cần thêm",
+    "title": "Vị trí của also",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Trường cũng cung cấp các lớp buổi tối.",
+    "goal": "Đặt also đúng chỗ với động từ thường và với be.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Trường cũng cung cấp các lớp buổi tối.” Hãy đọc câu tiếng Anh “The school also offers evening classes.” và xác định phần thông tin đang được nhấn mạnh. Also thường đứng trước động từ thường như offers; với is thì đặt sau is.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The school”, nối sang “also offers”, rồi đọc “evening classes.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The school offers also evening classes every.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2215,9 +2215,9 @@ window.STAGE_4 = [
   },
   {
     "id": 109,
-    "title": "For example minh họa nhận xét chung",
+    "title": "Minh họa nhận xét bằng for example",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Không gian công cộng hỗ trợ việc học. Ví dụ, thư viện cung cấp khu học yên tĩnh.",
+    "goal": "Dùng for example để đưa một trường hợp cụ thể.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Không gian công cộng hỗ trợ việc học. Ví dụ, thư viện cung cấp khu học yên tĩnh.” Hãy đọc câu tiếng Anh “Public spaces support learning. For example, libraries provide quiet study areas.” và xác định phần thông tin đang được nhấn mạnh. For example báo rằng trường hợp sau minh họa nhận xét trước; tránh dùng nó thay cho kết quả.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Public spaces support learning. For example, libraries”, nối sang “provide”, rồi đọc “quiet study areas.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Public spaces support learning. For example libraries provides quiet study areas.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2343,9 +2343,9 @@ window.STAGE_4 = [
   },
   {
     "id": 110,
-    "title": "Such as dẫn vào các ví dụ cụ thể",
+    "title": "Liệt kê ví dụ với such as",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Câu lạc bộ tổ chức các hoạt động như bơi và đạp xe.",
+    "goal": "Dùng such as trước ví dụ có hình thức song song.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Câu lạc bộ tổ chức các hoạt động như bơi và đạp xe.” Hãy đọc câu tiếng Anh “The club organises activities such as swimming and cycling.” và xác định phần thông tin đang được nhấn mạnh. Such as đứng trước danh sách ví dụ; swimming và cycling đều là tên hoạt động.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The club”, nối sang “organises”, rồi đọc “activities such as swimming and cycling.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The club organises activities such as swim and cycling.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2461,9 +2461,9 @@ window.STAGE_4 = [
   },
   {
     "id": 111,
-    "title": "Thay important bằng một từ gần nghĩa",
+    "title": "Viết lại important bằng essential",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Giao thông đáng tin cậy là thiết yếu với người lao động địa phương.",
+    "goal": "Chọn từ gần nghĩa và giữ đúng mức độ cần thiết.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Giao thông đáng tin cậy là thiết yếu với người lao động địa phương.” Hãy đọc câu tiếng Anh “Reliable transport is essential for local workers.” và xác định phần thông tin đang được nhấn mạnh. Essential gần với very important và nhấn mạnh sự cần thiết; giữ đối tượng và mức khẳng định phù hợp khi viết lại.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Reliable transport”, nối sang “is”, rồi đọc “essential for local workers.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Reliable transport is an essential for local workers.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2579,9 +2579,9 @@ window.STAGE_4 = [
   },
   {
     "id": 112,
-    "title": "Thay people bằng nhóm người chính xác",
+    "title": "Viết lại people bằng residents",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cư dân địa phương dùng công viên mỗi tối.",
+    "goal": "Gọi đúng nhóm người dựa trên thông tin về nơi sống.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cư dân địa phương dùng công viên mỗi tối.” Hãy đọc câu tiếng Anh “Local residents use the park every evening.” và xác định phần thông tin đang được nhấn mạnh. Residents chỉ những người sống tại nơi đó; chỉ thay people bằng residents khi ngữ cảnh xác nhận nơi ở.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Local residents”, nối sang “use”, rồi đọc “the park every evening.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Local residence use the park every evening.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2697,9 +2697,9 @@ window.STAGE_4 = [
   },
   {
     "id": 113,
-    "title": "Thay cách nói tăng bằng rise",
+    "title": "Viết lại xu hướng tăng với rise",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Số lượng khách tăng đều trong tháng Năm.",
+    "goal": "Đổi increase thành rise và giữ đúng thì.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Số lượng khách tăng đều trong tháng Năm.” Hãy đọc câu tiếng Anh “The number of visitors rose steadily during May.” và xác định phần thông tin đang được nhấn mạnh. Increase có thể đổi thành rise khi con số tự tăng; quá khứ của rise là rose.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The number of visitors”, nối sang “rose”, rồi đọc “steadily during May.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The number of visitors rised steadily during May.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2815,9 +2815,9 @@ window.STAGE_4 = [
   },
   {
     "id": 114,
-    "title": "Thay decrease bằng fall đúng ngữ cảnh",
+    "title": "Viết lại xu hướng giảm với fall",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thời gian đi lại trung bình giảm sau khi cầu mới mở.",
+    "goal": "Dùng fall hoặc fell và giữ đúng đối tượng thay đổi.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thời gian đi lại trung bình giảm sau khi cầu mới mở.” Hãy đọc câu tiếng Anh “Average travel time fell after the new bridge opened.” và xác định phần thông tin đang được nhấn mạnh. Fall diễn đạt một mức tự giảm; kể quá khứ bằng fell, giữ nguyên đại lượng thời gian khi viết lại.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Average travel time”, nối sang “fell”, rồi đọc “after the new bridge opened.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Average travel time felt after the new bridge opened.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2933,9 +2933,9 @@ window.STAGE_4 = [
   },
   {
     "id": 115,
-    "title": "Viết lại động từ bằng cụm danh từ",
+    "title": "Danh từ hóa khi mô tả biểu đồ",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Có một sự tăng mạnh trong việc sử dụng xe buýt.",
+    "goal": "Chuyển increased sharply thành a sharp increase mà vẫn giữ ý.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Có một sự tăng mạnh trong việc sử dụng xe buýt.” Hãy đọc câu tiếng Anh “There was a sharp increase in bus use.” và xác định phần thông tin đang được nhấn mạnh. Bus use increased sharply đổi thành a sharp increase in bus use; sharply đổi thành sharp để tả increase.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “There”, nối sang “was”, rồi đọc “a sharp increase in bus use.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “There was a sharply increase in bus use.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3051,9 +3051,9 @@ window.STAGE_4 = [
   },
   {
     "id": 116,
-    "title": "Đổi chủ động thành bị động giữ nguyên ý",
+    "title": "Đổi câu chủ động sang bị động",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các phòng học mới được xây bởi lao động địa phương.",
+    "goal": "Đưa đối tượng nhận hành động lên đầu và giữ thì của câu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các phòng học mới được xây bởi lao động địa phương.” Hãy đọc câu tiếng Anh “The new classrooms were built by local workers.” và xác định phần thông tin đang được nhấn mạnh. Từ Local workers built the new classrooms, đưa classrooms lên trước và đổi built thành were built.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The new classrooms”, nối sang “were built”, rồi đọc “by local workers.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The new classrooms was built by local workers.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3169,9 +3169,9 @@ window.STAGE_4 = [
   },
   {
     "id": 117,
-    "title": "Đổi bị động sang chủ động",
+    "title": "Đổi câu bị động sang chủ động",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Trường đã công bố kết quả hôm qua.",
+    "goal": "Đưa người thực hiện lên đầu và giữ thời điểm đã nêu.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Trường đã công bố kết quả hôm qua.” Hãy đọc câu tiếng Anh “The college published the results yesterday.” và xác định phần thông tin đang được nhấn mạnh. The results were published by the college đổi thành The college published the results; giữ yesterday và thời quá khứ.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The college”, nối sang “published”, rồi đọc “the results yesterday.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The college was published the results yesterday.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3287,9 +3287,9 @@ window.STAGE_4 = [
   },
   {
     "id": 118,
-    "title": "Đổi because sang because of",
+    "title": "Viết lại mệnh đề because bằng because of",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chuyến bay bị chậm vì gió mạnh.",
+    "goal": "Chuyển mệnh đề chỉ nguyên nhân thành cụm danh từ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chuyến bay bị chậm vì gió mạnh.” Hãy đọc câu tiếng Anh “The flight was delayed because of strong winds.” và xác định phần thông tin đang được nhấn mạnh. Because the winds were strong đổi thành because of strong winds; chuyển câu có were thành cụm tên sự việc.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The flight”, nối sang “was delayed”, rồi đọc “because of strong winds.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The flight was delayed because of the winds were strong.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3405,9 +3405,9 @@ window.STAGE_4 = [
   },
   {
     "id": 119,
-    "title": "Đổi although sang despite",
+    "title": "Viết lại mệnh đề although bằng despite",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Dù phí cao, khóa học vẫn thu hút nhiều người.",
+    "goal": "Chuyển mệnh đề nhượng bộ thành cụm phù hợp với despite.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Dù phí cao, khóa học vẫn thu hút nhiều người.” Hãy đọc câu tiếng Anh “Despite the high fee, the course attracted many learners.” và xác định phần thông tin đang được nhấn mạnh. Although the fee was high đổi thành despite the high fee; không giữ cả was sau despite.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Despite the high fee, the course”, nối sang “attracted”, rồi đọc “many learners.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Despite the fee was high, the course attracted many learners.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3528,9 +3528,9 @@ window.STAGE_4 = [
   },
   {
     "id": 120,
-    "title": "Tóm tắt và viết lại mà giữ nguyên số liệu",
+    "title": "Viết lại nhận xét về số liệu",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhìn chung, số người đi tàu tăng từ năm mươi lên bảy mươi.",
+    "goal": "Đổi cách diễn đạt nhưng giữ đại lượng, chiều biến động và các mốc.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhìn chung, số người đi tàu tăng từ năm mươi lên bảy mươi.” Hãy đọc câu tiếng Anh “Overall, the number of train users increased from fifty to seventy.” và xác định phần thông tin đang được nhấn mạnh. Có thể viết Train use rose from fifty to seventy; giữ nguyên phương tiện, chiều thay đổi và hai con số.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Overall, the number of train users”, nối sang “increased”, rồi đọc “from fifty to seventy.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Overall, the number of train users increased from seventy to fifty.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."

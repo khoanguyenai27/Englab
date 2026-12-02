@@ -76,9 +76,14 @@ class Assets(HTMLParser):
     def __init__(self):
         super().__init__()
         self.scripts = []
+        self.home_controls = 0
+        self.theme_controls = 0
 
     def handle_starttag(self, tag, attrs):
         p = dict(attrs)
+        if tag == "button":
+            self.home_controls += p.get("data-room") == "home"
+            self.theme_controls += p.get("data-pro") == "theme"
         source = p.get("src") if tag in ("script", "img") else p.get("href") if tag == "link" else None
         if source:
             require((ROOT / source).is_file(), f"Thiếu tệp index.html tham chiếu: {source}")
@@ -95,26 +100,36 @@ def main():
     require(node, "Cần cài Node.js để kiểm tra cú pháp JavaScript.")
     html = Assets()
     html.feed((ROOT / "index.html").read_text(encoding="utf8"))
+    require(html.home_controls == html.theme_controls == 1, "Cần đúng một nút Hôm nay và một nút Sáng / Tối")
     files = sorted((ROOT / "js").glob("*.js"))
     require(set(html.scripts) == {p.relative_to(ROOT).as_posix() for p in files}, "Danh sách script trong HTML không khớp")
     for file in files:
         run_node(node, "--check", str(file))
     print(f"PASS · Cú pháp {len(files)}/{len(files)} tệp JavaScript, đường dẫn HTML.")
-    run_node(node, "--check", str(ROOT / "tests" / "tuong_tac.cjs"))
+    run_node(node, "--check", str(ROOT / "tests" / "240_bai.cjs"))
     js = "global.window=global; const fs=require('node:fs'),vm=require('node:vm');"
     js += "for(const f of " + json.dumps(html.scripts) + ")vm.runInThisContext(fs.readFileSync(f,'utf8'),{filename:f});"
     data = json.loads(run_node(node, "-e", js + "console.log(JSON.stringify({stages:STAGES,all:LESSONS,ipa:IPA_DATA,placement:PLACEMENT}));"))
     stages, rows = data["stages"], data["all"]
-    require(len(stages) == 8 and [len(group) for group in stages] == [30,30,30,30,0,0,0,0], "Cần đủ 120 bài trong 4 chặng đầu và 4 chặng chờ")
-    require(len(rows) == 120, "Cần đủ 120 bài")
+    require(len(stages) == 8 and [len(group) for group in stages] == [30] * 8, "Cần 30 bài ở mỗi chặng")
+    require(len(rows) == 240, "Cần đủ 240 bài")
     for i, group in enumerate(stages):
         require(isinstance(group, list) and len(group) <= 30, "Dữ liệu chặng")
         ids = [r["id"] for r in group]
         require(ids == list(range(30*i + 1, 30*i + len(group) + 1)), f"ID sai trong chặng {i+1}")
     require([r["id"] for r in rows] == list(range(1, len(rows)+1)), "Dải ID gộp bị trùng hoặc gián đoạn")
-    require(len({r["title"] for r in rows}) == 120, "Tiêu đề bị trùng")
-    require(len({r["model"] for r in rows}) == 120, "Câu mẫu bị trùng")
+    require(len({r["title"] for r in rows}) == 240, "Tiêu đề bị trùng")
+    require(len({r["model"] for r in rows}) == 240, "Câu mẫu bị trùng")
+    schema = set(rows[30])
     for r in rows:
+        if r["id"] >= 121:
+            require(set(r) == schema, f"Bài {r['id']} lệch schema")
+            require(text(r["gapHint"]), f"Bài {r['id']} thiếu gợi ý điền từ")
+            require(len(r["vocab"]) == 3, f"Bài {r['id']} cần đủ 3 thẻ từ")
+            if 173 <= r["id"] <= 180:
+                require(r["document"][0].count("\n") >= 3, f"Bài {r['id']} thiếu sơ đồ")
+            if 231 <= r["id"] <= 240:
+                require(len(words(r["document"][0])) >= 90, f"Bài {r['id']} thiếu đoạn đọc tổng hợp")
         try:
             lesson(r)
         except (KeyError, ValueError, TypeError, IndexError) as exc:
@@ -176,7 +191,7 @@ if __name__ == "__main__":
     try:
         main()
         if "--tuong-tac" in sys.argv[1:]:
-            print(run_node(shutil.which("node"), str(ROOT / "tests" / "120_bai.cjs")), end="")
+            print(run_node(shutil.which("node"), str(ROOT / "tests" / "240_bai.cjs")), end="")
     except (ValueError, OSError, KeyError, TypeError, subprocess.CalledProcessError) as error:
         print(f"FAIL · {error}", file=sys.stderr)
         if isinstance(error, subprocess.CalledProcessError) and error.stderr:

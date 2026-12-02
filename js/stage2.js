@@ -1,9 +1,9 @@
 window.STAGE_2 = [
   {
     "id": 31,
-    "title": "Một căn phòng sáng và yên tĩnh",
+    "title": "Tính từ sau động từ be",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Căn phòng sáng và yên tĩnh.",
+    "goal": "Nối chủ ngữ với các đặc điểm bằng be và and.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Căn phòng sáng và yên tĩnh.” Hãy đọc câu tiếng Anh “The room is bright and quiet.” và xác định phần thông tin đang được nhấn mạnh. Dùng is để nối căn phòng với đặc điểm; hai từ miêu tả nối bằng and.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The room”, nối sang “is”, rồi đọc “bright and quiet.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The room bright and quiet.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -119,9 +119,9 @@ window.STAGE_2 = [
   },
   {
     "id": 32,
-    "title": "Tính từ đứng trước tên đồ vật",
+    "title": "Tính từ trước danh từ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chúng tôi cần một chiếc ghế thoải mái.",
+    "goal": "Xếp mạo từ, tính từ và danh từ đúng thứ tự trong một cụm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chúng tôi cần một chiếc ghế thoải mái.” Hãy đọc câu tiếng Anh “We need a comfortable chair.” và xác định phần thông tin đang được nhấn mạnh. Khi đặc điểm đi cùng đồ vật, đặt comfortable trước chair; a đứng trước cả cụm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “We”, nối sang “need”, rồi đọc “a comfortable chair.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “We need a chair comfortable.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -237,9 +237,9 @@ window.STAGE_2 = [
   },
   {
     "id": 33,
-    "title": "Phân biệt người thấy chán và việc gây chán",
+    "title": "Tính từ đuôi -ed và -ing",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các học viên thấy chán bài nói dài.",
+    "goal": "Dùng bored để tả cảm giác và boring để tả nguyên nhân gây chán.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các học viên thấy chán bài nói dài.” Hãy đọc câu tiếng Anh “The students are bored with the long talk.” và xác định phần thông tin đang được nhấn mạnh. Bored tả cảm giác của người; boring tả thứ gây cảm giác ấy.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The students”, nối sang “are”, rồi đọc “bored with the long talk.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The students are boring with the long talk.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -355,9 +355,9 @@ window.STAGE_2 = [
   },
   {
     "id": 34,
-    "title": "Mô tả cách làm việc bằng trạng từ",
+    "title": "Trạng từ chỉ cách thức",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Mai nói rõ ràng trong bài thuyết trình.",
+    "goal": "Dùng clearly để nói một người trình bày như thế nào.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Mai nói rõ ràng trong bài thuyết trình.” Hãy đọc câu tiếng Anh “Mai speaks clearly during the presentation.” và xác định phần thông tin đang được nhấn mạnh. Clearly cho biết Mai nói như thế nào; thêm ly vào clear để miêu tả cách nói.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Mai”, nối sang “speaks”, rồi đọc “clearly during the presentation.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Mai speaks clear during the presentation.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -473,9 +473,9 @@ window.STAGE_2 = [
   },
   {
     "id": 35,
-    "title": "Cẩn thận với good và well",
+    "title": "Phân biệt good và well",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Anh trai tôi nấu ăn rất giỏi.",
+    "goal": "Chọn good khi tả sự vật và well khi tả cách làm việc.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Anh trai tôi nấu ăn rất giỏi.” Hãy đọc câu tiếng Anh “My brother cooks very well.” và xác định phần thông tin đang được nhấn mạnh. Good thường tả người hoặc vật; well cho biết một việc được làm tốt ra sao.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “My brother”, nối sang “cooks”, rồi đọc “very well.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “My brother cooks very good.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -591,9 +591,9 @@ window.STAGE_2 = [
   },
   {
     "id": 36,
-    "title": "Đặt mức độ trước từ miêu tả",
+    "title": "Trạng từ chỉ mức độ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các hướng dẫn khá đơn giản.",
+    "goal": "Dùng quite hoặc very trước tính từ để điều chỉnh mức độ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các hướng dẫn khá đơn giản.” Hãy đọc câu tiếng Anh “The instructions are quite simple.” và xác định phần thông tin đang được nhấn mạnh. Quite đứng trước simple để giảm mức khẳng định; very simple nhấn mạnh mức đơn giản hơn.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The instructions”, nối sang “are”, rồi đọc “quite simple.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The instructions are simple quite.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -709,9 +709,9 @@ window.STAGE_2 = [
   },
   {
     "id": 37,
-    "title": "At đi với một giờ cụ thể",
+    "title": "Giới từ at với giờ",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Buổi thực hành bắt đầu lúc tám giờ rưỡi.",
+    "goal": "Dùng at trước giờ cụ thể và đọc giờ đúng theo lịch.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Buổi thực hành bắt đầu lúc tám giờ rưỡi.” Hãy đọc câu tiếng Anh “The workshop begins at half past eight.” và xác định phần thông tin đang được nhấn mạnh. Dùng at trước giờ cụ thể; half past eight nghĩa là tám giờ ba mươi.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The workshop”, nối sang “begins”, rồi đọc “at half past eight.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The workshop begins in half past eight.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -827,9 +827,9 @@ window.STAGE_2 = [
   },
   {
     "id": 38,
-    "title": "On đi với ngày và thứ",
+    "title": "Giới từ on với ngày",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhóm chúng tôi gặp nhau vào sáng thứ Sáu.",
+    "goal": "Dùng on trước thứ, ngày và cụm như Friday morning.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhóm chúng tôi gặp nhau vào sáng thứ Sáu.” Hãy đọc câu tiếng Anh “Our team meets on Friday morning.” và xác định phần thông tin đang được nhấn mạnh. Khi có một ngày cụ thể như Friday morning, dùng on trước cả cụm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Our team”, nối sang “meets”, rồi đọc “on Friday morning.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Our team meets at Friday morning.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -945,9 +945,9 @@ window.STAGE_2 = [
   },
   {
     "id": 39,
-    "title": "In đi với tháng và năm",
+    "title": "Giới từ in với tháng và năm",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Khóa học mới bắt đầu vào tháng Chín.",
+    "goal": "Dùng in cho những khoảng thời gian như tháng, năm hoặc mùa.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Khóa học mới bắt đầu vào tháng Chín.” Hãy đọc câu tiếng Anh “The new course starts in September.” và xác định phần thông tin đang được nhấn mạnh. Dùng in cho tháng, năm hoặc mùa; September là tháng chứ chưa phải một ngày cụ thể.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The new course”, nối sang “starts”, rồi đọc “in September.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The new course starts on September.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1063,9 +1063,9 @@ window.STAGE_2 = [
   },
   {
     "id": 40,
-    "title": "Phân biệt at và in khi nói nơi chốn",
+    "title": "Giới từ at và in chỉ nơi chốn",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Lan đợi ở trạm xe buýt.",
+    "goal": "Phân biệt một điểm hẹn với vị trí bên trong một không gian.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Lan đợi ở trạm xe buýt.” Hãy đọc câu tiếng Anh “Lan waits at the bus stop.” và xác định phần thông tin đang được nhấn mạnh. At xem trạm xe là điểm hẹn; in thường nhấn mạnh ở bên trong một không gian.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Lan”, nối sang “waits”, rồi đọc “at the bus stop.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Lan waits on the bus stop.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1181,9 +1181,9 @@ window.STAGE_2 = [
   },
   {
     "id": 41,
-    "title": "Dùng between và next to để chỉ đường",
+    "title": "Chỉ đường với between và next to",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Hiệu thuốc nằm giữa ngân hàng và quán cà phê.",
+    "goal": "Mô tả địa điểm nằm giữa hai mốc hoặc sát một mốc.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Hiệu thuốc nằm giữa ngân hàng và quán cà phê.” Hãy đọc câu tiếng Anh “The pharmacy is between the bank and the cafe.” và xác định phần thông tin đang được nhấn mạnh. Between cần hai mốc nối bằng and; next to chỉ sát bên một mốc.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The pharmacy”, nối sang “is”, rồi đọc “between the bank and the cafe.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The pharmacy is between the bank to the cafe.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1299,9 +1299,9 @@ window.STAGE_2 = [
   },
   {
     "id": 42,
-    "title": "Phân biệt đi đến và ở tại",
+    "title": "Phân biệt to và at",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chúng tôi đi bộ đến bảo tàng sau bữa trưa.",
+    "goal": "Dùng to cho đích đến và at cho vị trí.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chúng tôi đi bộ đến bảo tàng sau bữa trưa.” Hãy đọc câu tiếng Anh “We walk to the museum after lunch.” và xác định phần thông tin đang được nhấn mạnh. To chỉ đích đến của chuyển động; at dùng khi đã ở tại điểm đó.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “We”, nối sang “walk”, rồi đọc “to the museum after lunch.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “We walk at the museum after lunch.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1417,9 +1417,9 @@ window.STAGE_2 = [
   },
   {
     "id": 43,
-    "title": "So sánh hai đồ vật với đuôi er",
+    "title": "So sánh hơn với đuôi -er",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Chiếc túi này nhẹ hơn chiếc túi cũ của tôi.",
+    "goal": "So sánh hai đồ vật bằng tính từ ngắn và than.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Chiếc túi này nhẹ hơn chiếc túi cũ của tôi.” Hãy đọc câu tiếng Anh “This bag is lighter than my old bag.” và xác định phần thông tin đang được nhấn mạnh. Với light, thêm er thành lighter; than giới thiệu vật dùng để so sánh.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “This bag”, nối sang “is”, rồi đọc “lighter than my old bag.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “This bag is more lighter than my old bag.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1535,9 +1535,9 @@ window.STAGE_2 = [
   },
   {
     "id": 44,
-    "title": "So sánh với more và tính từ dài",
+    "title": "So sánh hơn với more",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Các buổi học trực tuyến tiện hơn các lớp buổi tối.",
+    "goal": "Dùng more với tính từ dài để so sánh hai lựa chọn.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Các buổi học trực tuyến tiện hơn các lớp buổi tối.” Hãy đọc câu tiếng Anh “Online lessons are more convenient than evening classes.” và xác định phần thông tin đang được nhấn mạnh. Convenient có nhiều nhịp nên dùng more convenient; giữ than trước đối tượng so sánh.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Online lessons”, nối sang “are”, rồi đọc “more convenient than evening classes.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Online lessons are convenienter than evening classes.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1653,9 +1653,9 @@ window.STAGE_2 = [
   },
   {
     "id": 45,
-    "title": "Nhận diện better và worse",
+    "title": "So sánh bất quy tắc với better và worse",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thời khóa biểu mới tốt hơn thời khóa biểu cũ.",
+    "goal": "Chuyển good và bad sang dạng so sánh hơn.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thời khóa biểu mới tốt hơn thời khóa biểu cũ.” Hãy đọc câu tiếng Anh “The new timetable is better than the old one.” và xác định phần thông tin đang được nhấn mạnh. Good đổi thành better khi so sánh; bad đổi thành worse; tránh thêm more trước hai từ này.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The new timetable”, nối sang “is”, rồi đọc “better than the old one.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The new timetable is more better than the old one.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1771,9 +1771,9 @@ window.STAGE_2 = [
   },
   {
     "id": 46,
-    "title": "Chọn tốt nhất trong cả nhóm",
+    "title": "So sánh nhất trong một nhóm",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Tuyến đường này là đường ngắn nhất đến trường.",
+    "goal": "Chọn một vật đứng đầu về một đặc điểm bằng the và dạng so sánh nhất.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Tuyến đường này là đường ngắn nhất đến trường.” Hãy đọc câu tiếng Anh “This route is the shortest way to school.” và xác định phần thông tin đang được nhấn mạnh. So một lựa chọn với cả nhóm thì dùng the shortest; the báo hiệu lựa chọn đứng đầu về độ ngắn.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “This route”, nối sang “is”, rồi đọc “the shortest way to school.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “This route is the most shortest way to school.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -1889,9 +1889,9 @@ window.STAGE_2 = [
   },
   {
     "id": 47,
-    "title": "Dùng as để nói hai mức bằng nhau",
+    "title": "So sánh bằng với as … as",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Đường màu xanh dài bằng đường màu đỏ.",
+    "goal": "Diễn đạt hai vật có cùng độ dài hoặc mức độ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Đường màu xanh dài bằng đường màu đỏ.” Hãy đọc câu tiếng Anh “The blue line is as long as the red line.” và xác định phần thông tin đang được nhấn mạnh. Giữ as ở cả trước và sau long; cách này nói hai độ dài bằng nhau.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The blue line”, nối sang “is”, rồi đọc “as long as the red line.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The blue line is as longer as the red line.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2007,9 +2007,9 @@ window.STAGE_2 = [
   },
   {
     "id": 48,
-    "title": "Mô tả khác biệt về số lượng",
+    "title": "So sánh số lượng với fewer và less",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Thành phố có ít công viên hơn thị trấn.",
+    "goal": "Dùng fewer cho vật đếm được và less cho lượng không đếm được.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Thành phố có ít công viên hơn thị trấn.” Hãy đọc câu tiếng Anh “The city has fewer parks than the town.” và xác định phần thông tin đang được nhấn mạnh. Parks đếm được từng cái nên dùng fewer; với lượng nước hoặc tiền dùng less.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The city”, nối sang “has”, rồi đọc “fewer parks than the town.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The city has less parks than the town.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2125,9 +2125,9 @@ window.STAGE_2 = [
   },
   {
     "id": 49,
-    "title": "Can diễn đạt khả năng hiện tại",
+    "title": "Diễn đạt khả năng với can",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Em gái tôi có thể giải thích biểu đồ rõ ràng.",
+    "goal": "Dùng can với động từ nguyên dạng để nói về khả năng hiện tại.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Em gái tôi có thể giải thích biểu đồ rõ ràng.” Hãy đọc câu tiếng Anh “My sister can explain the chart clearly.” và xác định phần thông tin đang được nhấn mạnh. Sau can dùng nguyên từ explain; khả năng thuộc hiện tại và không thêm s theo sister.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “My sister”, nối sang “can explain”, rồi đọc “the chart clearly.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “My sister can explains the chart clearly.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2243,9 +2243,9 @@ window.STAGE_2 = [
   },
   {
     "id": 50,
-    "title": "Could kể khả năng ngày trước",
+    "title": "Khả năng trong quá khứ với could",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Tôi đã biết bơi khi sáu tuổi.",
+    "goal": "Kể việc mình đã có thể làm ở một giai đoạn trước đây.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Tôi đã biết bơi khi sáu tuổi.” Hãy đọc câu tiếng Anh “I could swim when I was six.” và xác định phần thông tin đang được nhấn mạnh. Could nói khả năng trong một giai đoạn đã qua; swim đứng nguyên sau could.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “I”, nối sang “could swim”, rồi đọc “when I was six.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “I could swam when I was six.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2361,9 +2361,9 @@ window.STAGE_2 = [
   },
   {
     "id": 51,
-    "title": "Nhờ giúp lịch sự bằng could",
+    "title": "Lời nhờ lịch sự với could",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bạn có thể kiểm tra câu trả lời của tôi trước giờ học.",
+    "goal": "Dùng could để gợi ý hoặc hỏi nhờ giúp đỡ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bạn có thể kiểm tra câu trả lời của tôi trước giờ học.” Hãy đọc câu tiếng Anh “You could check my answer before class.” và xác định phần thông tin đang được nhấn mạnh. You could check là một gợi ý nhẹ; khi hỏi nhờ trực tiếp, đảo thành Could you check my answer?",
       "Luyện từng lượt: nghe câu một lần, đọc phần “You”, nối sang “could check”, rồi đọc “my answer before class.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “You could to check my answer before class.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2479,9 +2479,9 @@ window.STAGE_2 = [
   },
   {
     "id": 52,
-    "title": "Should để khuyên một việc nên làm",
+    "title": "Đưa lời khuyên với should",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bạn nên ôn những từ này tối nay.",
+    "goal": "Dùng should khi đề xuất việc người nghe nên làm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bạn nên ôn những từ này tối nay.” Hãy đọc câu tiếng Anh “You should review these words tonight.” và xác định phần thông tin đang được nhấn mạnh. Should thể hiện lời khuyên; review giữ nguyên vì should đã đứng phía trước.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “You”, nối sang “should review”, rồi đọc “these words tonight.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “You should reviews these words tonight.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2597,9 +2597,9 @@ window.STAGE_2 = [
   },
   {
     "id": 53,
-    "title": "Must cho quy định bắt buộc",
+    "title": "Nêu quy định với must",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Khách phải đeo thẻ bên trong tòa nhà.",
+    "goal": "Dùng must để diễn đạt nghĩa vụ bắt buộc.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Khách phải đeo thẻ bên trong tòa nhà.” Hãy đọc câu tiếng Anh “Visitors must wear a badge inside the building.” và xác định phần thông tin đang được nhấn mạnh. Must wear diễn đạt nghĩa vụ trong quy định; giữ wear nguyên dạng sau must.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Visitors”, nối sang “must wear”, rồi đọc “a badge inside the building.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Visitors must wearing a badge inside the building.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2715,9 +2715,9 @@ window.STAGE_2 = [
   },
   {
     "id": 54,
-    "title": "Must not và do not have to",
+    "title": "Phân biệt must not và do not have to",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Bạn không được đỗ xe gần cửa thoát hiểm.",
+    "goal": "Nhận ra khi nào một việc bị cấm và khi nào việc đó là tùy chọn.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Bạn không được đỗ xe gần cửa thoát hiểm.” Hãy đọc câu tiếng Anh “You must not park near the emergency exit.” và xác định phần thông tin đang được nhấn mạnh. Must not là cấm làm; do not have to chỉ rằng không bắt buộc làm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “You”, nối sang “must not park”, rồi đọc “near the emergency exit.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “You do not have to park near the emergency exit.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2833,9 +2833,9 @@ window.STAGE_2 = [
   },
   {
     "id": 55,
-    "title": "Have to khi hoàn cảnh đòi hỏi",
+    "title": "Nghĩa vụ với have to và has to",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Cô ấy phải hoàn thành báo cáo hôm nay.",
+    "goal": "Chọn have to hoặc has to theo chủ ngữ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Cô ấy phải hoàn thành báo cáo hôm nay.” Hãy đọc câu tiếng Anh “She has to finish the report today.” và xác định phần thông tin đang được nhấn mạnh. Với she ở hiện tại, have to đổi thành has to; finish sau to giữ nguyên.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “She”, nối sang “has to finish”, rồi đọc “the report today.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “She have to finish the report today.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -2951,9 +2951,9 @@ window.STAGE_2 = [
   },
   {
     "id": 56,
-    "title": "Might khi chưa chắc chắn",
+    "title": "Nêu khả năng chưa chắc với might",
     "skill": "Ngữ pháp",
-    "goal": "Dùng câu để diễn đạt đúng ý: Tàu có thể đến muộn vì trời mưa.",
+    "goal": "Dùng might để nêu một khả năng, chẳng hạn tàu có thể đến muộn.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Tàu có thể đến muộn vì trời mưa.” Hãy đọc câu tiếng Anh “The train might arrive late because of the rain.” và xác định phần thông tin đang được nhấn mạnh. Might báo một khả năng chưa chắc; arrive không thêm s sau might.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The train”, nối sang “might arrive”, rồi đọc “late because of the rain.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The train might arrives late because of the rain.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3069,9 +3069,9 @@ window.STAGE_2 = [
   },
   {
     "id": 57,
-    "title": "Mô tả biểu đồ tăng",
+    "title": "Mô tả xu hướng tăng trên biểu đồ",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Số học viên tăng từ bốn mươi lên sáu mươi.",
+    "goal": "Dùng from và to để nêu giá trị đầu và cuối.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Số học viên tăng từ bốn mươi lên sáu mươi.” Hãy đọc câu tiếng Anh “The number of students rises from forty to sixty.” và xác định phần thông tin đang được nhấn mạnh. From nêu điểm đầu và to nêu điểm cuối; the number là một con số nên dùng rises.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “The number of students”, nối sang “rises”, rồi đọc “from forty to sixty.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “The number of students rise from forty to sixty.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3187,9 +3187,9 @@ window.STAGE_2 = [
   },
   {
     "id": 58,
-    "title": "Mô tả mức giảm",
+    "title": "Mô tả mức giảm với by và to",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Việc sử dụng xe buýt giảm mười phần trăm trong tháng Sáu.",
+    "goal": "Phân biệt mức giảm với giá trị còn lại cuối kỳ.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Việc sử dụng xe buýt giảm mười phần trăm trong tháng Sáu.” Hãy đọc câu tiếng Anh “Bus use falls by ten percent in June.” và xác định phần thông tin đang được nhấn mạnh. By nêu mức chênh lệch; to nêu giá trị cuối; falls by ten percent khác falls to ten percent.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Bus use”, nối sang “falls”, rồi đọc “by ten percent in June.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Bus use falls to ten percent in June.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3305,9 +3305,9 @@ window.STAGE_2 = [
   },
   {
     "id": 59,
-    "title": "So sánh hai cột trong biểu đồ",
+    "title": "So sánh hai nhóm trên biểu đồ",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhóm A dành nhiều thời gian đọc hơn nhóm B.",
+    "goal": "Dùng more … than để so thời lượng đọc giữa hai nhóm.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhóm A dành nhiều thời gian đọc hơn nhóm B.” Hãy đọc câu tiếng Anh “Group A spends more time reading than Group B.” và xác định phần thông tin đang được nhấn mạnh. Spends time reading diễn đạt dành thời gian đọc; more time than so lượng thời gian của hai nhóm.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Group A”, nối sang “spends”, rồi đọc “more time reading than Group B.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Group A spends more time to read than Group B.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."
@@ -3423,9 +3423,9 @@ window.STAGE_2 = [
   },
   {
     "id": 60,
-    "title": "Tóm tắt một biểu đồ đơn giản",
+    "title": "Viết nhận xét tổng quan cho biểu đồ",
     "skill": "IELTS",
-    "goal": "Dùng câu để diễn đạt đúng ý: Nhìn chung, đi xe buýt là lựa chọn phổ biến nhất.",
+    "goal": "Dùng Overall để nêu xu hướng hoặc lựa chọn nổi bật nhất.",
     "intro": [
       "Trong bài này, bạn muốn nói: “Nhìn chung, đi xe buýt là lựa chọn phổ biến nhất.” Hãy đọc câu tiếng Anh “Overall, bus travel is the most popular choice.” và xác định phần thông tin đang được nhấn mạnh. Overall mở một nhận xét bao quát; the most popular chọn một phương tiện nổi bật giữa nhiều lựa chọn.",
       "Luyện từng lượt: nghe câu một lần, đọc phần “Overall, bus travel”, nối sang “is”, rồi đọc “the most popular choice.”. Tự dịch lại toàn câu bằng ý của mình. Đối chiếu câu “Overall, bus travel is most popular choice.” với câu mẫu để nhìn thấy chỗ cần sửa trước khi làm bài."

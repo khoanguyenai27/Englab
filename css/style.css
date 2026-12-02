@@ -2176,3 +2176,19 @@ dialog {
     transition: none;
   }
 }
+
+.ielts-passage {
+  margin: 1rem 0;
+  white-space: pre-line;
+}
+.ielts-map {
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: .5rem;
+  padding: 1rem;
+  line-height: 1.8;
+  font-family: "JetBrains Mono", monospace;
+}
+#ielts-transcript:not(:empty) {
+  margin-top: 1rem;
+}
